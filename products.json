@@ -642,11 +642,11 @@
       "images": [
         {
           "src": "assets/products/mwrp45wgm8oo0.webp",
-          "thumb": "assets/products/mwrp45wgm8oo0.webp",
-          "width": 293,
-          "height": 520,
-          "thumbWidth": 293,
-          "thumbHeight": 520,
+          "thumb": "assets/products/mwrp45wgm8oo0-400w.webp",
+          "width": 563,
+          "height": 1000,
+          "thumbWidth": 400,
+          "thumbHeight": 710,
           "alt": "Money Bouquet (₹50 Notes) — custom gifting creation by Pittara Khushiyan Ka"
         }
       ]
