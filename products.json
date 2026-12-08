@@ -925,7 +925,7 @@
     },
     {
       "id": "pkk52",
-      "name": "Grand 51,000 Shagun Money Bouquet with Velvet Roses",
+      "name": "Grand ₹51,000 Shagun Money Bouquet with Velvet Roses",
       "category": "Shagun & Money Gifts",
       "instagramUrl": "https://www.instagram.com/reel/DfRt-ACJBmT/?jplx=MWZhY3I1N3FwMDliMQ==",
       "images": [
@@ -936,7 +936,7 @@
           "height": 1200,
           "thumbWidth": 400,
           "thumbHeight": 716,
-          "alt": "Grand 51,000 Shagun Money Bouquet with Velvet Roses — custom gifting creation by Pittara Khushiyan Ka"
+          "alt": "Grand ₹51,000 Shagun Money Bouquet with Velvet Roses — custom gifting creation by Pittara Khushiyan Ka"
         }
       ]
     },
@@ -1401,7 +1401,7 @@
     },
     {
       "id": "pkk80",
-      "name": "Twin Red & Gold Wrapped ₹20 Shagun Money Bouquets",
+      "name": "Twin Red & Gold Wrapped ₹10 Shagun Money Bouquets",
       "category": "Shagun & Money Gifts",
       "instagramUrl": "",
       "images": [
@@ -1412,7 +1412,7 @@
           "height": 900,
           "thumbWidth": 400,
           "thumbHeight": 300,
-          "alt": "Twin Red & Gold Wrapped ₹20 Shagun Money Bouquets — custom gifting creation by Pittara Khushiyan Ka"
+          "alt": "Twin Red & Gold Wrapped ₹10 Shagun Money Bouquets — custom gifting creation by Pittara Khushiyan Ka"
         }
       ]
     },
@@ -3011,7 +3011,7 @@
     },
     {
       "id": "pkk171",
-      "name": "“1,100” & “2,100” Red Shagun Cash Boxes with Shubh-Labh Pearl Accents",
+      "name": "“₹1,100” & “₹2,100” Red Shagun Cash Boxes with Shubh-Labh Pearl Accents",
       "category": "Shagun & Money Gifts",
       "instagramUrl": "",
       "images": [
@@ -3022,7 +3022,7 @@
           "height": 1080,
           "thumbWidth": 400,
           "thumbHeight": 533,
-          "alt": "“1,100” & “2,100” Red Shagun Cash Boxes with Shubh-Labh Pearl Accents — custom gifting creation by Pittara Khushiyan Ka"
+          "alt": "“₹1,100” & “₹2,100” Red Shagun Cash Boxes with Shubh-Labh Pearl Accents — custom gifting creation by Pittara Khushiyan Ka"
         }
       ]
     },
@@ -3188,6 +3188,40 @@
           "alt": "“Happy Anniversary” Butterfly Balloon Arch, Couple Photos & Piñata Cake Tray — custom gifting creation by Pittara Khushiyan Ka"
         }
       ]
+    },
+    {
+      "id": "pkk180",
+      "name": "Pastel Net & Photo-Tag Bulk Celebration Hampers",
+      "category": "Festive & Snack Hampers",
+      "instagramUrl": "",
+      "images": [
+        {
+          "src": "assets/products/pkk180.webp",
+          "thumb": "assets/products/pkk180-400w.webp",
+          "width": 750,
+          "height": 1000,
+          "thumbWidth": 400,
+          "thumbHeight": 533,
+          "alt": "Pastel Net & Photo-Tag Bulk Celebration Hampers — custom gifting creation by Pittara Khushiyan Ka"
+        }
+      ]
+    },
+    {
+      "id": "pkk181",
+      "name": "“Happiness” Mega Chocolate & Snacks Surprise Bouquet",
+      "category": "Festive & Snack Hampers",
+      "instagramUrl": "",
+      "images": [
+        {
+          "src": "assets/products/pkk181.webp",
+          "thumb": "assets/products/pkk181-400w.webp",
+          "width": 900,
+          "height": 1200,
+          "thumbWidth": 400,
+          "thumbHeight": 533,
+          "alt": "“Happiness” Mega Chocolate & Snacks Surprise Bouquet — custom gifting creation by Pittara Khushiyan Ka"
+        }
+      ]
     }
   ],
   "reviews": [
@@ -3279,7 +3313,7 @@
       "text": "Exceptionally Good Quality. They Turn the Simplest thing into one of the most Premium Product with their Packaging. Their Smashable Cakes are highly addictive. Yeh Har occasion chahe birthday ho, wedding ho ya kuch hor sabh ke lie ek se ek luxury products mai deal krte hai 👍🏽",
       "screenshot": "assets/products/review-rev09.webp",
       "consentConfirmed": true,
-      "referenceUrl": "https://share.google/rYNqvpygiRARMK0WW"
+      "referenceUrl": "https://share.google/t8cTmeQIf4YLRUNRF"
     },
     {
       "id": "rev10",
@@ -3313,12 +3347,42 @@
     },
     {
       "id": "rev13",
-      "who": "bhavnish Dry Fruits",
+      "who": "Bhavnish Dry Fruits",
       "source": "WhatsApp",
       "stars": 5,
       "text": "Acha laga ❤️ Bhoot jada ❤️",
       "screenshot": "assets/products/review-rev13.webp",
       "consentConfirmed": true
+    },
+    {
+      "id": "rev14",
+      "who": "Diksha Jain",
+      "source": "Google",
+      "stars": 5,
+      "text": "Exceptionally Good Quality. They Turn the Simplest thing into one of the most Premium Product with their Packaging. Their Smashable Cakes are highly addictive. Yeh Har occasion chahe birthday ho, wedding ho ya kuch hor sabh ke lie ek se ek luxury products mai deal krte hai 👍🏽",
+      "screenshot": "assets/products/review-rev14.webp",
+      "consentConfirmed": true,
+      "referenceUrl": "https://share.google/cv46y7xTi9fJZqcfQ"
+    },
+    {
+      "id": "rev15",
+      "who": "Anu Garg",
+      "source": "Google",
+      "stars": 5,
+      "text": "Bahut hi badhiya experience aur zabardast quality! Diksha ji ka kaam kaafi creative hai aur delivery bhi time par mili. Thanku dear bahut sunder bouquet 💐 banaya hai 💕💞",
+      "screenshot": "assets/products/review-rev15.webp",
+      "consentConfirmed": true,
+      "referenceUrl": "https://goo.gl/maps/JvXCnxe6C1cboeqW8?g_st=ac"
+    },
+    {
+      "id": "rev16",
+      "who": "deepikajain",
+      "source": "Google",
+      "stars": 5,
+      "text": "",
+      "screenshot": "assets/products/review-rev16.webp",
+      "consentConfirmed": true,
+      "referenceUrl": "https://goo.gl/maps/TPhTv4XdQ6fdkfEK9?g_st=ac"
     }
   ]
 }
