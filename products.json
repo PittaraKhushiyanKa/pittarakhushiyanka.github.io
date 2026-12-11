@@ -48,13 +48,14 @@
         {
           "src": "assets/products/pkk01.webp",
           "thumb": "assets/products/pkk01-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Palki Cash & Jewellery Shagun Tray — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk02",
@@ -65,8 +66,8 @@
         {
           "src": "assets/products/pkk02.webp",
           "thumb": "assets/products/pkk02-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Groom’s Suit Trousseau Packing Box — custom gifting creation by Pittara Khushiyan Ka"
@@ -82,13 +83,14 @@
         {
           "src": "assets/products/pkk03.webp",
           "thumb": "assets/products/pkk03-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "PKK Anniversary Photo & Balloon Platter — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "₹1,399"
     },
     {
       "id": "pkk04",
@@ -99,8 +101,8 @@
         {
           "src": "assets/products/pkk04.webp",
           "thumb": "assets/products/pkk04-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "5-Petal Floral Dry Fruit Platter — custom gifting creation by Pittara Khushiyan Ka"
@@ -116,8 +118,8 @@
         {
           "src": "assets/products/pkk05.webp",
           "thumb": "assets/products/pkk05-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Festive Yellow & Green Snack Hampers — custom gifting creation by Pittara Khushiyan Ka"
@@ -133,8 +135,8 @@
         {
           "src": "assets/products/pkk06.webp",
           "thumb": "assets/products/pkk06-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "3-Tier Baby Diaper Cake (Himalaya Hamper) — custom gifting creation by Pittara Khushiyan Ka"
@@ -150,8 +152,8 @@
         {
           "src": "assets/products/pkk07.webp",
           "thumb": "assets/products/pkk07-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Princess Baby Wardrobe Hamper — custom gifting creation by Pittara Khushiyan Ka"
@@ -167,8 +169,8 @@
         {
           "src": "assets/products/pkk08.webp",
           "thumb": "assets/products/pkk08-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "“His” Groom Trousseau Shirt Hamper — custom gifting creation by Pittara Khushiyan Ka"
@@ -184,13 +186,14 @@
         {
           "src": "assets/products/pkk09.webp",
           "thumb": "assets/products/pkk09-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Royal ₹500 Shagun Cash Tray — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk10",
@@ -201,13 +204,14 @@
         {
           "src": "assets/products/pkk10.webp",
           "thumb": "assets/products/pkk10-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "₹100 Money Bouquet & Trousseau Gift Set — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk11",
@@ -218,8 +222,8 @@
         {
           "src": "assets/products/pkk11.webp",
           "thumb": "assets/products/pkk11-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Princess Baby Wardrobe Hamper (“Fufu Ki Ladli & Bhua Ki Jaan”) — custom gifting creation by Pittara Khushiyan Ka"
@@ -235,8 +239,8 @@
         {
           "src": "assets/products/pkk12.webp",
           "thumb": "assets/products/pkk12-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "“Cuties” Plush Toys & Baby Gift Basket — custom gifting creation by Pittara Khushiyan Ka"
@@ -252,8 +256,8 @@
         {
           "src": "assets/products/pkk13.webp",
           "thumb": "assets/products/pkk13-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Newborn Baby Girl Clothes & Socks Gift Tray — custom gifting creation by Pittara Khushiyan Ka"
@@ -269,8 +273,8 @@
         {
           "src": "assets/products/pkk14.webp",
           "thumb": "assets/products/pkk14-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "“Comfy” Personalized Baby Clothes Hamper (Kritvi) — custom gifting creation by Pittara Khushiyan Ka"
@@ -286,8 +290,8 @@
         {
           "src": "assets/products/pkk15.webp",
           "thumb": "assets/products/pkk15-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Mothercare Baby Skincare & Bath Essentials Basket — custom gifting creation by Pittara Khushiyan Ka"
@@ -303,13 +307,14 @@
         {
           "src": "assets/products/pkk16.webp",
           "thumb": "assets/products/pkk16-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "₹20 Money Bouquet & Multi-Currency Shagun Tray Combo — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk17",
@@ -320,8 +325,8 @@
         {
           "src": "assets/products/pkk17.webp",
           "thumb": "assets/products/pkk17-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Net-Wrapped Luxury Blanket Trousseau Hampers — custom gifting creation by Pittara Khushiyan Ka"
@@ -337,13 +342,14 @@
         {
           "src": "assets/products/pkk18.webp",
           "thumb": "assets/products/pkk18-400w.webp",
-          "width": 960,
-          "height": 720,
+          "width": 1200,
+          "height": 900,
           "thumbWidth": 400,
           "thumbHeight": 300,
           "alt": "Multi-Currency Shagun Cash Tray (₹50, ₹100, ₹200, ₹500 & $1 Notes) — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk19",
@@ -354,8 +360,8 @@
         {
           "src": "assets/products/pkk19.webp",
           "thumb": "assets/products/pkk19-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "“Nanu Nani Ki Jaan” Baby Wardrobe & Toy Hamper — custom gifting creation by Pittara Khushiyan Ka"
@@ -371,8 +377,8 @@
         {
           "src": "assets/products/pkk20.webp",
           "thumb": "assets/products/pkk20-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "“Mausi Mausa Ki Jaan” Baby Girl Dress & Wardrobe Rack — custom gifting creation by Pittara Khushiyan Ka"
@@ -388,8 +394,8 @@
         {
           "src": "assets/products/pkk21.webp",
           "thumb": "assets/products/pkk21-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Net-Wrapped Mee Mee Musical Cot Mobile Gift Box — custom gifting creation by Pittara Khushiyan Ka"
@@ -405,13 +411,14 @@
         {
           "src": "assets/products/pkk22.webp",
           "thumb": "assets/products/pkk22-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Powder Blue Acrylic ₹500 Shagun Cash & Floral Box — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk23",
@@ -422,8 +429,8 @@
         {
           "src": "assets/products/pkk23.webp",
           "thumb": "assets/products/pkk23-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Sky Blue Net Pouch 7-Jar Dry Fruit Tray — custom gifting creation by Pittara Khushiyan Ka"
@@ -456,8 +463,8 @@
         {
           "src": "assets/products/pkk25.webp",
           "thumb": "assets/products/pkk25-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Powder Blue Pleated Fan 7-Bowl Dry Fruit Platter — custom gifting creation by Pittara Khushiyan Ka"
@@ -473,8 +480,8 @@
         {
           "src": "assets/products/pkk26.webp",
           "thumb": "assets/products/pkk26-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Pearl-Bordered Floral & Wheat Dry Fruit Platter — custom gifting creation by Pittara Khushiyan Ka"
@@ -490,8 +497,8 @@
         {
           "src": "assets/products/pkk27.webp",
           "thumb": "assets/products/pkk27-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "“Damad Ji” Groom Suit & Complete Grooming Trousseau Box — custom gifting creation by Pittara Khushiyan Ka"
@@ -507,13 +514,14 @@
         {
           "src": "assets/products/pkk28.webp",
           "thumb": "assets/products/pkk28-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Royal ₹20 Note Shagun Cash Box with Pearl & Floral Trim — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk29",
@@ -524,8 +532,8 @@
         {
           "src": "assets/products/pkk29.webp",
           "thumb": "assets/products/pkk29-400w.webp",
-          "width": 540,
-          "height": 960,
+          "width": 900,
+          "height": 1600,
           "thumbWidth": 400,
           "thumbHeight": 711,
           "alt": "Pink & Gold Gota Patti Festive Snack Tray — custom gifting creation by Pittara Khushiyan Ka"
@@ -541,8 +549,8 @@
         {
           "src": "assets/products/pkk30.webp",
           "thumb": "assets/products/pkk30-400w.webp",
-          "width": 540,
-          "height": 960,
+          "width": 900,
+          "height": 1600,
           "thumbWidth": 400,
           "thumbHeight": 711,
           "alt": "Classic Snacks, Cookies & Soft Drinks Gift Tray — custom gifting creation by Pittara Khushiyan Ka"
@@ -558,8 +566,8 @@
         {
           "src": "assets/products/pkk31.webp",
           "thumb": "assets/products/pkk31-400w.webp",
-          "width": 540,
-          "height": 960,
+          "width": 900,
+          "height": 1600,
           "thumbWidth": 400,
           "thumbHeight": 711,
           "alt": "Personalized Men’s Gift Box (Shirt, Flask, Wallet, Belt & Chocolates) — custom gifting creation by Pittara Khushiyan Ka"
@@ -575,8 +583,8 @@
         {
           "src": "assets/products/pkk32.webp",
           "thumb": "assets/products/pkk32-400w.webp",
-          "width": 536,
-          "height": 960,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "“You Are Precious” Birthday Photo Memory Box & Mug Hamper — custom gifting creation by Pittara Khushiyan Ka"
@@ -626,8 +634,8 @@
         {
           "src": "assets/products/pkk35.webp",
           "thumb": "assets/products/pkk35-400w.webp",
-          "width": 960,
-          "height": 720,
+          "width": 1200,
+          "height": 900,
           "thumbWidth": 400,
           "thumbHeight": 300,
           "alt": "Purple Fairy Butterfly Princess Wardrobe Hamper — custom gifting creation by Pittara Khushiyan Ka"
@@ -643,13 +651,14 @@
         {
           "src": "assets/products/mwrp45wgm8oo0.webp",
           "thumb": "assets/products/mwrp45wgm8oo0-400w.webp",
-          "width": 563,
-          "height": 1000,
+          "width": 900,
+          "height": 1599,
           "thumbWidth": 400,
           "thumbHeight": 710,
           "alt": "Money Bouquet (₹50 Notes) — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk36",
@@ -677,8 +686,8 @@
         {
           "src": "assets/products/pkk37.webp",
           "thumb": "assets/products/pkk37-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "“Happy Anniversary” LED Photo Memory Box & Handbag Hamper — custom gifting creation by Pittara Khushiyan Ka"
@@ -694,13 +703,14 @@
         {
           "src": "assets/products/pkk38.webp",
           "thumb": "assets/products/pkk38-400w.webp",
-          "width": 732,
-          "height": 1200,
+          "width": 900,
+          "height": 1475,
           "thumbWidth": 400,
           "thumbHeight": 656,
           "alt": "“Faaz” Personalized Wooden ₹50 Note Shagun Cash & Baby’s Breath Carrier — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk39",
@@ -734,7 +744,8 @@
           "thumbHeight": 525,
           "alt": "Blush Pink ₹100 Shagun Cash & Rose Box — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk41",
@@ -779,8 +790,8 @@
         {
           "src": "assets/products/pkk43.webp",
           "thumb": "assets/products/pkk43-400w.webp",
-          "width": 1200,
-          "height": 675,
+          "width": 1600,
+          "height": 900,
           "thumbWidth": 400,
           "thumbHeight": 225,
           "alt": "Silver-Trimmed Snacks, Cookies & Soft Drinks Gift Tray — custom gifting creation by Pittara Khushiyan Ka"
@@ -796,8 +807,8 @@
         {
           "src": "assets/products/pkk44.webp",
           "thumb": "assets/products/pkk44-400w.webp",
-          "width": 1200,
-          "height": 675,
+          "width": 1600,
+          "height": 900,
           "thumbWidth": 400,
           "thumbHeight": 225,
           "alt": "Geometric Gable Window Snacks & Cookies Gift Box — custom gifting creation by Pittara Khushiyan Ka"
@@ -830,8 +841,8 @@
         {
           "src": "assets/products/pkk46.webp",
           "thumb": "assets/products/pkk46-400w.webp",
-          "width": 1200,
-          "height": 675,
+          "width": 1600,
+          "height": 900,
           "thumbWidth": 400,
           "thumbHeight": 225,
           "alt": "Sky Blue Star-Bow Cane Basket Snacks & Beverage Hampers — custom gifting creation by Pittara Khushiyan Ka"
@@ -847,13 +858,14 @@
         {
           "src": "assets/products/pkk47.webp",
           "thumb": "assets/products/pkk47-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Luxury Currency & Velvet Rose Shagun Money Bouquet — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk48",
@@ -864,8 +876,8 @@
         {
           "src": "assets/products/pkk48.webp",
           "thumb": "assets/products/pkk48-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Floral Wicker Basket Chocolates & Personal Care Hamper — custom gifting creation by Pittara Khushiyan Ka"
@@ -881,8 +893,8 @@
         {
           "src": "assets/products/pkk49.webp",
           "thumb": "assets/products/pkk49-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Duo Chocolate Bouquets & Purple Ribbon Snacks Hamper Tray — custom gifting creation by Pittara Khushiyan Ka"
@@ -898,8 +910,8 @@
         {
           "src": "assets/products/pkk50.webp",
           "thumb": "assets/products/pkk50-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Pink Ribbon Acrylic Box Chocolates & Snacks Hamper — custom gifting creation by Pittara Khushiyan Ka"
@@ -915,13 +927,14 @@
         {
           "src": "assets/products/pkk51.webp",
           "thumb": "assets/products/pkk51-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Pearl & Floral Dollar Shagun Cash Tray — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk52",
@@ -932,13 +945,14 @@
         {
           "src": "assets/products/pkk52.webp",
           "thumb": "assets/products/pkk52-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Grand ₹51,000 Shagun Money Bouquet with Velvet Roses — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk53",
@@ -949,8 +963,8 @@
         {
           "src": "assets/products/pkk53.webp",
           "thumb": "assets/products/pkk53-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Floral Brocade Pini Boxes Pair with Dry Fruits — custom gifting creation by Pittara Khushiyan Ka"
@@ -966,8 +980,8 @@
         {
           "src": "assets/products/pkk54.webp",
           "thumb": "assets/products/pkk54-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Monogram Handbag, Ferrero Rocher & Gift Tray Hamper — custom gifting creation by Pittara Khushiyan Ka"
@@ -983,8 +997,8 @@
         {
           "src": "assets/products/pkk55.webp",
           "thumb": "assets/products/pkk55-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Embroidered Teal Suit & Bridal Trousseau Hamper Box — custom gifting creation by Pittara Khushiyan Ka"
@@ -1017,13 +1031,14 @@
         {
           "src": "assets/products/pkk57.webp",
           "thumb": "assets/products/pkk57-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Pearl-Bordered Standing ₹500 Shagun Cash & Floral Frame Tray — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk58",
@@ -1034,13 +1049,14 @@
         {
           "src": "assets/products/pkk58.webp",
           "thumb": "assets/products/pkk58-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Gold Framed Rolled ₹10 Note Shagun Cash & Floral Box — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk59",
@@ -1051,13 +1067,14 @@
         {
           "src": "assets/products/pkk59.webp",
           "thumb": "assets/products/pkk59-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Wooden Rolled Currency Carry Basket with Baby’s Breath & Rose Bow — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk60",
@@ -1068,13 +1085,14 @@
         {
           "src": "assets/products/pkk60.webp",
           "thumb": "assets/products/pkk60-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Sage Green Rose & Pearl-Brooch ₹20 Note Shagun Bouquet — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk61",
@@ -1085,13 +1103,14 @@
         {
           "src": "assets/products/pkk61.webp",
           "thumb": "assets/products/pkk61-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Blue & White Floral Rolled Currency Shagun Cash Box — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk62",
@@ -1102,13 +1121,14 @@
         {
           "src": "assets/products/pkk62.webp",
           "thumb": "assets/products/pkk62-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Pearl-Trimmed Gold Tassel Rolled Currency Shagun Tray — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk63",
@@ -1119,8 +1139,8 @@
         {
           "src": "assets/products/pkk63.webp",
           "thumb": "assets/products/pkk63-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "9-Grid Assorted Dry Fruits, Dehydrated Fruits & Floral Candle Tray — custom gifting creation by Pittara Khushiyan Ka"
@@ -1136,8 +1156,8 @@
         {
           "src": "assets/products/pkk64.webp",
           "thumb": "assets/products/pkk64-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Custom Bridal Trousseau & Pink Ribbon Festive Apparel Trays — custom gifting creation by Pittara Khushiyan Ka"
@@ -1153,8 +1173,8 @@
         {
           "src": "assets/products/pkk65.webp",
           "thumb": "assets/products/pkk65-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "“Happy Anniversary” Ferrero Rocher & Assorted Chocolates Luxury Tray — custom gifting creation by Pittara Khushiyan Ka"
@@ -1170,13 +1190,14 @@
         {
           "src": "assets/products/pkk66.webp",
           "thumb": "assets/products/pkk66-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Purple Ribbon Rolled Banknote & Floral Illustration Shagun Tray — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk67",
@@ -1187,8 +1208,8 @@
         {
           "src": "assets/products/pkk67.webp",
           "thumb": "assets/products/pkk67-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "6-Bowl Standing Pleated Mesh Dry Fruit & Floral Platter — custom gifting creation by Pittara Khushiyan Ka"
@@ -1204,8 +1225,8 @@
         {
           "src": "assets/products/pkk68.webp",
           "thumb": "assets/products/pkk68-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "5-Compartment Pearl-Bordered Dry Fruits & Dried Strawberries Tray — custom gifting creation by Pittara Khushiyan Ka"
@@ -1221,28 +1242,11 @@
         {
           "src": "assets/products/pkk69.webp",
           "thumb": "assets/products/pkk69-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Embroidered Olive Ethnic Suit & GRADO Fabric Shagun Trousseau Tray — custom gifting creation by Pittara Khushiyan Ka"
-        }
-      ]
-    },
-    {
-      "id": "pkk70",
-      "name": "“Happy Anniversary” Balloon, Personalised Photos & Piñata Cake Tray",
-      "category": "Personalised & Occasion Gifts",
-      "instagramUrl": "https://www.instagram.com/reel/DfCjUkWJfUC/?gwpx=NnF3eXA0YzFlb3dr",
-      "images": [
-        {
-          "src": "assets/products/pkk70.webp",
-          "thumb": "assets/products/pkk70-400w.webp",
-          "width": 960,
-          "height": 1200,
-          "thumbWidth": 400,
-          "thumbHeight": 500,
-          "alt": "“Happy Anniversary” Balloon, Personalised Photos & Piñata Cake Tray — custom gifting creation by Pittara Khushiyan Ka"
         }
       ]
     },
@@ -1255,8 +1259,8 @@
         {
           "src": "assets/products/pkk71.webp",
           "thumb": "assets/products/pkk71-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Embroidered Ethnic Suit & Pearl Garland Trousseau Gifting Tray — custom gifting creation by Pittara Khushiyan Ka"
@@ -1272,13 +1276,14 @@
         {
           "src": "assets/products/pkk72.webp",
           "thumb": "assets/products/pkk72-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Purple Ribbon Pleated Currency Shagun Money Doll — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk73",
@@ -1295,7 +1300,8 @@
           "thumbHeight": 300,
           "alt": "Gota Patti Border ₹200 & ₹50 Shagun Cash Tray with Pink Roses — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk74",
@@ -1312,7 +1318,8 @@
           "thumbHeight": 533,
           "alt": "LED Lit Floral Frame ₹500 Shagun Cash Box — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk75",
@@ -1329,7 +1336,8 @@
           "thumbHeight": 300,
           "alt": "Teal Paisley Framed Rolled ₹50 Note Shagun Cash Tray — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk76",
@@ -1346,7 +1354,8 @@
           "thumbHeight": 533,
           "alt": "Red Bow & Gold Ribbon Framed Rolled ₹10 Note Shagun Tray — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk77",
@@ -1363,7 +1372,8 @@
           "thumbHeight": 300,
           "alt": "Gold Framed Rolled ₹50 Note Shagun Cash Tray with Red Ribbon — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk78",
@@ -1380,7 +1390,8 @@
           "thumbHeight": 533,
           "alt": "Black & Gold Wrapped Currency Bouquet with Yellow Sunflower — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk79",
@@ -1397,7 +1408,8 @@
           "thumbHeight": 300,
           "alt": "Black & Gold ₹20 Money Bouquet & Multi-Currency Shagun Tray Combo — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk80",
@@ -1414,7 +1426,8 @@
           "thumbHeight": 300,
           "alt": "Twin Red & Gold Wrapped ₹10 Shagun Money Bouquets — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk81",
@@ -1425,8 +1438,8 @@
         {
           "src": "assets/products/pkk81.webp",
           "thumb": "assets/products/pkk81-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Cream & Gold Rolled ₹50 Shagun Money Bouquet with Peach Roses — custom gifting creation by Pittara Khushiyan Ka"
@@ -1442,8 +1455,8 @@
         {
           "src": "assets/products/pkk82.webp",
           "thumb": "assets/products/pkk82-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "“Rokafied” KitKat & ₹100 Shagun Cash Roka Gift Tray — custom gifting creation by Pittara Khushiyan Ka"
@@ -1459,8 +1472,8 @@
         {
           "src": "assets/products/pkk83.webp",
           "thumb": "assets/products/pkk83-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Purple Ribbon Snacks & Cookies Bulk Gift Boxes Set (PKK By Diksha) — custom gifting creation by Pittara Khushiyan Ka"
@@ -1476,8 +1489,8 @@
         {
           "src": "assets/products/pkk84.webp",
           "thumb": "assets/products/pkk84-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Festive Rakhi Snacks, Chocolates & Treats Hamper Box — custom gifting creation by Pittara Khushiyan Ka"
@@ -1493,8 +1506,8 @@
         {
           "src": "assets/products/pkk85.webp",
           "thumb": "assets/products/pkk85-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Pink Ribbon Window Gift Boxes Bulk Festive Snacks Set — custom gifting creation by Pittara Khushiyan Ka"
@@ -1510,8 +1523,8 @@
         {
           "src": "assets/products/pkk86.webp",
           "thumb": "assets/products/pkk86-400w.webp",
-          "width": 670,
-          "height": 1200,
+          "width": 900,
+          "height": 1612,
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Customised Snacks & Cookies Bulk Festive Hamper Boxes — custom gifting creation by Pittara Khushiyan Ka"
@@ -1686,7 +1699,8 @@
           "thumbHeight": 401,
           "alt": "Black & Gold Wrapped Pleated ₹50 Money Bouquet with Red Rose — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk97",
@@ -1703,7 +1717,8 @@
           "thumbHeight": 400,
           "alt": "2-Tier ₹100 & ₹50 Currency Roll Cake with Gold Ginkgo Fan & Floral Topper — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk98",
@@ -1720,7 +1735,8 @@
           "thumbHeight": 533,
           "alt": "“Rattan & Meenu” 3-Tier ₹20 Currency Cake with Couple Photo & Red Heart Balloon — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk99",
@@ -1822,7 +1838,8 @@
           "thumbHeight": 399,
           "alt": "Pink & Sky Blue Window Boxes Pair with Rolled Notes & Floral Decor — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk105",
@@ -1924,7 +1941,8 @@
           "thumbHeight": 400,
           "alt": "Lavender & Rose Gold Wrapped ₹200 Shagun Money Bouquet with Baby’s Breath — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk111",
@@ -2043,7 +2061,8 @@
           "thumbHeight": 400,
           "alt": "Pearl-Bordered ₹100 Rolled Currency Shagun Tray with Pink Roses & Gold Leaves — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk118",
@@ -2060,7 +2079,8 @@
           "thumbHeight": 400,
           "alt": "3-Fan ₹500, ₹200 & ₹100 Pleated Currency Shagun Tray with Floral Accents — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk119",
@@ -2077,7 +2097,8 @@
           "thumbHeight": 400,
           "alt": "Hot Pink Pearl-Trimmed Ganesh Idol & ₹100 Shagun Cash Tray — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk120",
@@ -2213,7 +2234,8 @@
           "thumbHeight": 429,
           "alt": "Circular Fan-Folded ₹500 Currency Shagun Tray — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk128",
@@ -2230,7 +2252,8 @@
           "thumbHeight": 400,
           "alt": "Multi-Fan ₹500, ₹200 & ₹100 Shagun Cash Tray with Floral Accents — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk129",
@@ -2247,7 +2270,8 @@
           "thumbHeight": 400,
           "alt": "3-Row Rolled ₹100 Currency Shagun Tray with Pink Ribbon Bows & Florals — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk130",
@@ -2264,7 +2288,8 @@
           "thumbHeight": 400,
           "alt": "Gold-Bordered Framed ₹50 Currency Shagun Tray with Pink Roses — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk131",
@@ -2284,25 +2309,8 @@
       ]
     },
     {
-      "id": "pkk132",
-      "name": "Textured Milk Chocolate Gift Bar",
-      "category": "Festive & Snack Hampers",
-      "instagramUrl": "",
-      "images": [
-        {
-          "src": "assets/products/pkk132.webp",
-          "thumb": "assets/products/pkk132-400w.webp",
-          "width": 1200,
-          "height": 1200,
-          "thumbWidth": 400,
-          "thumbHeight": 400,
-          "alt": "Textured Milk Chocolate Gift Bar — custom gifting creation by Pittara Khushiyan Ka"
-        }
-      ]
-    },
-    {
       "id": "pkk133",
-      "name": "“Happy Birthday” Decorated Chocolate Bar with Pink Flowers & Sprinkles",
+      "name": "“Happy Birthday” Personalized Chocolate Bar (Front & Bubble Back)",
       "category": "Personalised & Occasion Gifts",
       "instagramUrl": "",
       "images": [
@@ -2313,7 +2321,16 @@
           "height": 1200,
           "thumbWidth": 400,
           "thumbHeight": 400,
-          "alt": "“Happy Birthday” Decorated Chocolate Bar with Pink Flowers & Sprinkles — custom gifting creation by Pittara Khushiyan Ka"
+          "alt": "“Happy Birthday” Personalized Chocolate Bar (front side) — custom gifting creation by Pittara Khushiyan Ka"
+        },
+        {
+          "src": "assets/products/pkk133-2.webp",
+          "thumb": "assets/products/pkk133-2-400w.webp",
+          "width": 1200,
+          "height": 1200,
+          "thumbWidth": 400,
+          "thumbHeight": 400,
+          "alt": "“Happy Birthday” Personalized Chocolate Bar (textured bubble back) — custom gifting creation by Pittara Khushiyan Ka"
         }
       ]
     },
@@ -2383,7 +2400,8 @@
           "thumbHeight": 400,
           "alt": "Pearl-Bordered ₹2000 & ₹500 Shagun Cash Tray with Cream Rose — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk138",
@@ -2528,7 +2546,8 @@
           "thumbHeight": 400,
           "alt": "“DM to Smash It” Pink Heart Piñata Cake with Mallet & Blue Rose — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "₹649"
     },
     {
       "id": "pkk146",
@@ -2545,7 +2564,8 @@
           "thumbHeight": 412,
           "alt": "“₹1000 Bouquet” Black & Gold Wrapped ₹10 Note Bouquet with Butterfly & White Roses — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk147",
@@ -2582,8 +2602,8 @@
         {
           "src": "assets/products/pkk148.webp",
           "thumb": "assets/products/pkk148-400w.webp",
-          "width": 640,
-          "height": 1136,
+          "width": 900,
+          "height": 1598,
           "thumbWidth": 400,
           "thumbHeight": 710,
           "alt": "Black & Gold Wrapped KitKat Bouquet with Red Ribbon & Pearl Accent — custom gifting creation by Pittara Khushiyan Ka"
@@ -2592,7 +2612,7 @@
     },
     {
       "id": "pkk149",
-      "name": "Signature Round Dry Fruit & Tutti-Frutti Cake in Floral Handle Window Box",
+      "name": "Signature Round Dry Fruit & Tutti-Frutti Vanilla Cake in Floral Window Box",
       "category": "Festive & Snack Hampers",
       "instagramUrl": "",
       "images": [
@@ -2603,7 +2623,7 @@
           "height": 1080,
           "thumbWidth": 400,
           "thumbHeight": 400,
-          "alt": "Signature Round Dry Fruit & Tutti-Frutti Cake in Floral Handle Window Box (top view) — custom gifting creation by Pittara Khushiyan Ka"
+          "alt": "Signature Round Dry Fruit & Tutti-Frutti Vanilla Cake in Floral Window Box (top view) — custom gifting creation by Pittara Khushiyan Ka"
         },
         {
           "src": "assets/products/pkk149-2.webp",
@@ -2612,7 +2632,7 @@
           "height": 1080,
           "thumbWidth": 400,
           "thumbHeight": 400,
-          "alt": "Signature Round Dry Fruit & Tutti-Frutti Cake in Floral Handle Window Box (unboxed view) — custom gifting creation by Pittara Khushiyan Ka"
+          "alt": "Signature Round Dry Fruit & Tutti-Frutti Vanilla Cake in Floral Window Box (unboxed view) — custom gifting creation by Pittara Khushiyan Ka"
         },
         {
           "src": "assets/products/pkk149-3.webp",
@@ -2621,9 +2641,10 @@
           "height": 1080,
           "thumbWidth": 400,
           "thumbHeight": 400,
-          "alt": "Signature Round Dry Fruit & Tutti-Frutti Cake in Floral Handle Window Box (packaged box) — custom gifting creation by Pittara Khushiyan Ka"
+          "alt": "Signature Round Dry Fruit & Tutti-Frutti Vanilla Cake in Floral Window Box (packaged box) — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "₹229 per pound"
     },
     {
       "id": "pkk150",
@@ -2734,7 +2755,8 @@
           "thumbHeight": 400,
           "alt": "Pink Sprinkled White Heart Piñata Cake Box with Mallet & Pink Bow (open box) — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "₹649"
     },
     {
       "id": "pkk156",
@@ -2751,7 +2773,8 @@
           "thumbHeight": 400,
           "alt": "Gold-Dusted Black & Gold Heart Piñata Cake with Mallet, Red Ribbon & Roses — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "₹649"
     },
     {
       "id": "pkk157",
@@ -2768,7 +2791,8 @@
           "thumbHeight": 400,
           "alt": "Rainbow Star-Sprinkled Dark Chocolate Heart Piñata Cake with Pink Bow Mallet — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "₹649"
     },
     {
       "id": "pkk158",
@@ -2785,7 +2809,8 @@
           "thumbHeight": 400,
           "alt": "Red Drizzle & Silver Pearl Decorated White Heart Piñata Cake with Mallet — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "₹649"
     },
     {
       "id": "pkk159",
@@ -2802,7 +2827,8 @@
           "thumbHeight": 400,
           "alt": "Pink Drizzled Chocolate Bars Quartet on Black Serving Paddle — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "₹69 each"
     },
     {
       "id": "pkk160",
@@ -2836,11 +2862,12 @@
           "thumbHeight": 533,
           "alt": "Maroon Rose & ₹100 / ₹50 Currency Bouquet with Gold Rose Accents — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk162",
-      "name": "Chocolate, Pistachio, Almond & Choco-Chip Dry Fruit Loaf Cake",
+      "name": "Chocolate, Pistachio, Almond & Choco-Chip Brownie",
       "category": "Festive & Snack Hampers",
       "instagramUrl": "",
       "images": [
@@ -2851,7 +2878,7 @@
           "height": 1080,
           "thumbWidth": 400,
           "thumbHeight": 400,
-          "alt": "Chocolate, Pistachio, Almond & Choco-Chip Dry Fruit Loaf Cake (whole loaf) — custom gifting creation by Pittara Khushiyan Ka"
+          "alt": "Chocolate, Pistachio, Almond & Choco-Chip Brownie (whole loaf) — custom gifting creation by Pittara Khushiyan Ka"
         },
         {
           "src": "assets/products/pkk162-2.webp",
@@ -2860,13 +2887,14 @@
           "height": 1080,
           "thumbWidth": 400,
           "thumbHeight": 400,
-          "alt": "Chocolate, Pistachio, Almond & Choco-Chip Dry Fruit Loaf Cake (sliced view) — custom gifting creation by Pittara Khushiyan Ka"
+          "alt": "Chocolate, Pistachio, Almond & Choco-Chip Brownie (sliced view) — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "₹269 per pound"
     },
     {
       "id": "pkk163",
-      "name": "Choco-Chip & Tutti-Frutti Topped Golden Cake on Black Plate",
+      "name": "Choco-Chip & Tutti-Frutti Topped Golden Vanilla Cake",
       "category": "Festive & Snack Hampers",
       "instagramUrl": "",
       "images": [
@@ -2877,9 +2905,10 @@
           "height": 1080,
           "thumbWidth": 400,
           "thumbHeight": 400,
-          "alt": "Choco-Chip & Tutti-Frutti Topped Golden Cake on Black Plate — custom gifting creation by Pittara Khushiyan Ka"
+          "alt": "Choco-Chip & Tutti-Frutti Topped Golden Vanilla Cake — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "₹229 per pound"
     },
     {
       "id": "pkk164",
@@ -2896,7 +2925,8 @@
           "thumbHeight": 400,
           "alt": "Pearl-Bordered ₹200 & ₹100 Fan Cash Tray with “Ring Ceremony” Topper — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk165",
@@ -2967,13 +2997,14 @@
         {
           "src": "assets/products/pkk168.webp",
           "thumb": "assets/products/pkk168-400w.webp",
-          "width": 640,
-          "height": 1138,
+          "width": 900,
+          "height": 1600,
           "thumbWidth": 400,
           "thumbHeight": 711,
           "alt": "Pearl-Bordered Rolled ₹200 & ₹20 Currency Shagun Tray with Pink Roses — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk169",
@@ -3024,7 +3055,8 @@
           "thumbHeight": 533,
           "alt": "“₹1,100” & “₹2,100” Red Shagun Cash Boxes with Shubh-Labh Pearl Accents — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk172",
@@ -3058,7 +3090,8 @@
           "thumbHeight": 400,
           "alt": "“New Money Dress” Pleated ₹500 Currency Doll with Pearl Bun & Cream Ribbon — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk174",
@@ -3127,7 +3160,8 @@
           "thumbHeight": 400,
           "alt": "Multi-Tier ₹10, ₹20, ₹50 & ₹100 Fan Currency Bouquet with Pink Bow — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "Making Charges: ₹8.5 per note"
     },
     {
       "id": "pkk177",
@@ -3153,11 +3187,12 @@
           "thumbHeight": 400,
           "alt": "“Paru” Personalized Heart Piñata Cake with Sprinkles & Nut Toppings (smashed view) — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "₹649"
     },
     {
       "id": "pkk178",
-      "name": "Nut & Almond Topped Chocolate Loaf Cake with PKK By Diksha Standee",
+      "name": "Nut & Almond Topped Chocolate Brownie (PKK By Diksha)",
       "category": "Festive & Snack Hampers",
       "instagramUrl": "https://www.instagram.com/p/Day2XBJPWMa/?jplx=NHJuc3pscWZvMXNi",
       "images": [
@@ -3168,9 +3203,10 @@
           "height": 1000,
           "thumbWidth": 400,
           "thumbHeight": 400,
-          "alt": "Nut & Almond Topped Chocolate Loaf Cake with PKK By Diksha Standee — custom gifting creation by Pittara Khushiyan Ka"
+          "alt": "Nut & Almond Topped Chocolate Brownie (PKK By Diksha) — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "₹269 per pound"
     },
     {
       "id": "pkk179",
@@ -3187,7 +3223,8 @@
           "thumbHeight": 476,
           "alt": "“Happy Anniversary” Butterfly Balloon Arch, Couple Photos & Piñata Cake Tray — custom gifting creation by Pittara Khushiyan Ka"
         }
-      ]
+      ],
+      "price": "₹1,699"
     },
     {
       "id": "pkk180",
@@ -3198,8 +3235,8 @@
         {
           "src": "assets/products/pkk180.webp",
           "thumb": "assets/products/pkk180-400w.webp",
-          "width": 750,
-          "height": 1000,
+          "width": 900,
+          "height": 1200,
           "thumbWidth": 400,
           "thumbHeight": 533,
           "alt": "Pastel Net & Photo-Tag Bulk Celebration Hampers — custom gifting creation by Pittara Khushiyan Ka"
