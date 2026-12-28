@@ -287,6 +287,23 @@
       ]
     },
     {
+      "id": "pkk192",
+      "name": "Punjabi Folk Dolls & Gold Fan “Happy Lohri” Dry Fruit, Gajak & Chikki Wooden Tray",
+      "category": "Festive & Snack Hampers",
+      "instagramUrl": "",
+      "images": [
+        {
+          "src": "assets/products/pkk192.webp",
+          "thumb": "assets/products/pkk192-400w.webp",
+          "width": 959,
+          "height": 1200,
+          "thumbWidth": 400,
+          "thumbHeight": 500,
+          "alt": "Punjabi Folk Dolls & Gold Fan “Happy Lohri” Dry Fruit, Gajak & Chikki Wooden Tray — custom gifting creation by Pittara Khushiyan Ka"
+        }
+      ]
+    },
+    {
       "id": "pkk09",
       "name": "Royal ₹500 Shagun Cash Tray",
       "category": "Shagun & Money Gifts",
@@ -317,6 +334,23 @@
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "3-Tier Baby Diaper Cake (Himalaya Hamper) — custom gifting creation by Pittara Khushiyan Ka"
+        }
+      ]
+    },
+    {
+      "id": "pkk194",
+      "name": "Gold Tassel & Peach Ribbon “1st Lohri” Acrylic-Lid Box with Embossed Cookies, Popcorn & Rewari",
+      "category": "Festive & Snack Hampers",
+      "instagramUrl": "",
+      "images": [
+        {
+          "src": "assets/products/pkk194.webp",
+          "thumb": "assets/products/pkk194-400w.webp",
+          "width": 908,
+          "height": 1200,
+          "thumbWidth": 400,
+          "thumbHeight": 529,
+          "alt": "Gold Tassel & Peach Ribbon “1st Lohri” Acrylic-Lid Box with Embossed Cookies, Popcorn & Rewari — custom gifting creation by Pittara Khushiyan Ka"
         }
       ]
     },
@@ -355,6 +389,23 @@
       ]
     },
     {
+      "id": "pkk193",
+      "name": "“Riyan” White Net-Wrapped Wooden Square Lohri Return Gift Boxes with Custom Cookies & Treats",
+      "category": "Festive & Snack Hampers",
+      "instagramUrl": "",
+      "images": [
+        {
+          "src": "assets/products/pkk193.webp",
+          "thumb": "assets/products/pkk193-400w.webp",
+          "width": 996,
+          "height": 1200,
+          "thumbWidth": 400,
+          "thumbHeight": 482,
+          "alt": "“Riyan” White Net-Wrapped Wooden Square Lohri Return Gift Boxes with Custom Cookies & Treats — custom gifting creation by Pittara Khushiyan Ka"
+        }
+      ]
+    },
+    {
       "id": "pkk39",
       "name": "Ivory Bridal Clutch & Footwear Trousseau Tray with Pink Net & Florals",
       "category": "Wedding & Trousseau",
@@ -385,6 +436,23 @@
           "thumbWidth": 400,
           "thumbHeight": 400,
           "alt": "Gold Filigree & Pearl Handle Basket “Happy Lohri” Potli & Gajak Hamper — custom gifting creation by Pittara Khushiyan Ka"
+        }
+      ]
+    },
+    {
+      "id": "pkk195",
+      "name": "“Lohri ATM” 3-Tier Cutout Display Hamper with Gajak, Rewari, Peanuts & Festive Munchies",
+      "category": "Festive & Snack Hampers",
+      "instagramUrl": "",
+      "images": [
+        {
+          "src": "assets/products/pkk195.webp",
+          "thumb": "assets/products/pkk195-400w.webp",
+          "width": 760,
+          "height": 1200,
+          "thumbWidth": 400,
+          "thumbHeight": 632,
+          "alt": "“Lohri ATM” 3-Tier Cutout Display Hamper with Gajak, Rewari, Peanuts & Festive Munchies — custom gifting creation by Pittara Khushiyan Ka"
         }
       ]
     },
@@ -428,6 +496,32 @@
           "thumbWidth": 400,
           "thumbHeight": 400,
           "alt": "3-Fan ₹500, ₹200 & ₹100 Pleated Currency Shagun Tray with Floral Accents — custom gifting creation by Pittara Khushiyan Ka"
+        }
+      ]
+    },
+    {
+      "id": "pkk191",
+      "name": "“Rudransh’s First Lohri” Colourful Net & Gold Ribbon Bulk Lohri Hampers",
+      "category": "Festive & Snack Hampers",
+      "instagramUrl": "",
+      "images": [
+        {
+          "src": "assets/products/pkk191.webp",
+          "thumb": "assets/products/pkk191-400w.webp",
+          "width": 992,
+          "height": 1200,
+          "thumbWidth": 400,
+          "thumbHeight": 484,
+          "alt": "“Rudransh’s First Lohri” Colourful Net & Gold Ribbon Bulk Lohri Hampers (front view) — custom gifting creation by Pittara Khushiyan Ka"
+        },
+        {
+          "src": "assets/products/pkk191-2.webp",
+          "thumb": "assets/products/pkk191-2-400w.webp",
+          "width": 978,
+          "height": 1200,
+          "thumbWidth": 400,
+          "thumbHeight": 491,
+          "alt": "“Rudransh’s First Lohri” Colourful Net & Gold Ribbon Bulk Lohri Hampers (angled view) — custom gifting creation by Pittara Khushiyan Ka"
         }
       ]
     },
@@ -3568,6 +3662,26 @@
       "screenshot": "assets/products/review-rev20.webp",
       "consentConfirmed": true,
       "referenceUrl": "https://goo.gl/maps/MoZ2ficUgeD9mRVC8?g_st=ac"
+    },
+    {
+      "id": "rev21",
+      "who": "Pooja Bansal",
+      "source": "Google",
+      "stars": 5,
+      "text": "I must say , these cakes are very delicious 😋 Everyone must try them ....",
+      "screenshot": "assets/products/review-rev21.webp",
+      "consentConfirmed": true,
+      "referenceUrl": "https://goo.gl/maps/J64xSrEWRbSyFr6q6?g_st=ac"
+    },
+    {
+      "id": "rev22",
+      "who": "Abeer Jindal",
+      "source": "Google",
+      "stars": 5,
+      "text": "",
+      "screenshot": "assets/products/review-rev22.webp",
+      "consentConfirmed": true,
+      "referenceUrl": "https://goo.gl/maps/Jf3zzxKKaSRFF45B6?g_st=ac"
     }
   ]
 }
