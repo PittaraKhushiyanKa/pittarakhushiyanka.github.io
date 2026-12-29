@@ -3682,6 +3682,35 @@
       "screenshot": "assets/products/review-rev22.webp",
       "consentConfirmed": true,
       "referenceUrl": "https://goo.gl/maps/Jf3zzxKKaSRFF45B6?g_st=ac"
+    },
+    {
+      "id": "rev23",
+      "who": "Jayesh Bansal",
+      "source": "Google",
+      "stars": 5,
+      "text": "Good quality and variety of items for a reasonable prices leaves u always satisfied so,10/10",
+      "screenshot": "assets/products/review-rev23.webp",
+      "consentConfirmed": true,
+      "referenceUrl": "https://share.google/JIvnYQy6DODh9o1QT"
+    },
+    {
+      "id": "rev24",
+      "who": "I will not tell",
+      "source": "Google",
+      "stars": 5,
+      "text": "Best !!!",
+      "screenshot": "assets/products/review-rev24.webp",
+      "consentConfirmed": true,
+      "referenceUrl": "https://share.google/r8u443q9FCjnBB7dj"
+    },
+    {
+      "id": "rev25",
+      "who": "Ridit Goyal",
+      "source": "Google",
+      "stars": 5,
+      "text": "Very good quality products nice collection",
+      "screenshot": "assets/products/review-rev25.webp",
+      "consentConfirmed": true
     }
   ]
 }
