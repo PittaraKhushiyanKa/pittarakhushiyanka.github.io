@@ -1,8 +1,8 @@
 /* Pittara Khushiyan Ka — Lightweight Offline Service Worker */
 "use strict";
 
-var SHELL_CACHE = "pkk-shell-v1";
-var IMAGE_CACHE = "pkk-images-v1";
+var SHELL_CACHE = "pkk-shell-v2";
+var IMAGE_CACHE = "pkk-images-v2";
 var MAX_CACHED_IMAGES = 140;
 
 var CORE_ASSETS = [

@@ -1667,6 +1667,60 @@
           }
         ]
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pittarakhushiyanka.github.io/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What products does Pittara Khushiyan Ka (PKK) offer in Bathinda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pittara Khushiyan Ka (PKK) in Bathinda, Punjab crafts custom luxury gift hampers, shagun cash trays, money bouquets, eggless dry-fruit and heart piñata cakes, dry-fruit platters, baby and newborn wardrobe hampers, wedding trousseau packing, and festive or corporate gifting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are all gift hampers, shagun trays, and cakes customisable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every hamper, shagun tray, money bouquet, trousseau box, and cake is made to order and customised to your colour theme, budget, names, photos, and occasion preferences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I check prices and place an order with Pittara Khushiyan Ka?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tap Enquire on WhatsApp on any product card (or shortlist multiple designs using the heart button and tap Enquire All) to message Diksha (+91 94654 05026) or Rudra (+91 98787 71090) directly with your selected product links."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you handle bulk wedding trousseau packing and festive hampers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We take bulk orders for wedding trousseau packing, baby announcements, Lohri, Diwali, Rakhi, birthday return gifts, and corporate gifting across Bathinda and Punjab."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Pittara Khushiyan Ka located?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pittara Khushiyan Ka is a custom luxury gifting studio based in Bathinda, Punjab, India, serving Bathinda, nearby cities across Punjab, and custom orders across India."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I share multiple shortlisted creations in one WhatsApp message?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Tap the heart icon on any products you like, then click Enquire All or View Page in the bottom shortlist bar to generate a single link showing all your chosen designs together."
+          }
+        }
+      ]
     }
   ]
 }
@@ -4418,6 +4472,76 @@
       color: var(--mut);
     }
 
+
+    /* SEO Studio Overview & Collapsible FAQ Accordion */
+    .faq-section {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 6px 14px 36px;
+    }
+    @media (min-width: 768px) {
+      .faq-section { padding: 8px 24px 44px; }
+    }
+    .faq-shell {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 20px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    @media (min-width: 768px) {
+      .faq-shell { padding: 26px 28px; }
+    }
+    .faq-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    @media (min-width: 768px) {
+      .faq-list { grid-template-columns: 1fr 1fr; gap: 12px; }
+    }
+    details.faq-item {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      transition: border-color 0.18s ease, background-color 0.18s ease;
+    }
+    details.faq-item[open] {
+      border-color: var(--gold);
+      background: var(--bg-soft);
+    }
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--ink);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "+";
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--gold-ink);
+      flex: none;
+      line-height: 1;
+    }
+    details.faq-item[open] summary::after {
+      content: "−";
+    }
+    details.faq-item p {
+      margin: 9px 0 0;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--ink-soft);
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation-duration: 0.01ms !important;
@@ -4490,13 +4614,160 @@
   <div class="draft-banner" id="draft-banner" hidden></div>
 
   <main id="main-content" class="container" tabindex="-1">
-    <noscript>
-      <section aria-labelledby="noscript-heading">
-        <h2 id="noscript-heading" class="sec-title">Pittara Khushiyan Ka — Custom Luxury Gift Hampers</h2>
-        <p class="sec-sub">Enable JavaScript to browse all 195 handcrafted shagun trays, money bouquets, dry-fruit platters, baby wardrobe hampers, wedding trousseau packing, birthday, festive and corporate hampers from Pittara Khushiyan Ka (PKK • <span lang="hi">पिटारा खुशियां का</span>) in Bathinda, Punjab, or reach us directly on <a href="https://wa.me/919465405026" target="_blank" rel="noopener noreferrer">WhatsApp</a> and <a href="https://www.instagram.com/pittara.khushiyan.ka?igsh=dGdjdGFyaG0wcHhu" target="_blank" rel="noopener noreferrer">Instagram</a>.</p>
-      </section>
-    </noscript>
+    <section id="gallery-section" aria-labelledby="static-gallery-heading">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow">Curated Portfolio • Bathinda, Punjab</div>
+          <h2 id="static-gallery-heading" class="sec-title">Custom Luxury Gift Hampers, Shagun Trays &amp; Cakes</h2>
+          <p class="sec-sub">Browse 195 handcrafted creations by Pittara Khushiyan Ka (PKK • <span lang="hi">पिटारा खुशियां का</span>) — shagun money bouquets, wedding trousseau packing, dry-fruit platters, heart piñata cakes, baby wardrobe hampers, and festive gifts.</p>
+        </div>
+      </div>
+      <div class="product-grid">
+          <article class="p-card">
+            <a class="p-media" href="#product-pkk52" style="text-decoration:none">
+              <img src="assets/products/pkk52-400w.webp" alt="Grand ₹51,000 Shagun Money Bouquet with Velvet Roses — custom gifting creation by Pittara Khushiyan Ka" width="400" height="716" loading="lazy" decoding="async">
+            </a>
+            <div class="p-body">
+              <span class="p-cat">Shagun &amp; Money Gifts</span>
+              <h3 class="p-title">Grand ₹51,000 Shagun Money Bouquet with Velvet Roses</h3>
+            </div>
+          </article>
+          <article class="p-card">
+            <a class="p-media" href="#product-pkk190" style="text-decoration:none">
+              <img src="assets/products/pkk190-400w.webp" alt="Black &amp; Gold Wrapped Dairy Milk Silk Oreo, KitKat, Amul Dark &amp; Baby’s Breath Bouquet — custom gifting creation by Pittara Khushiyan Ka" width="400" height="533" loading="lazy" decoding="async">
+            </a>
+            <div class="p-body">
+              <span class="p-cat">Personalised &amp; Occasion Gifts</span>
+              <h3 class="p-title">Black &amp; Gold Wrapped Dairy Milk Silk Oreo, KitKat, Amul Dark &amp; Baby’s Breath Bouquet</h3>
+            </div>
+          </article>
+          <article class="p-card">
+            <a class="p-media" href="#product-pkk176" style="text-decoration:none">
+              <img src="assets/products/pkk176-400w.webp" alt="Multi-Tier ₹10, ₹20, ₹50 &amp; ₹100 Fan Currency Bouquet with Pink Bow — custom gifting creation by Pittara Khushiyan Ka" width="400" height="400" loading="lazy" decoding="async">
+            </a>
+            <div class="p-body">
+              <span class="p-cat">Shagun &amp; Money Gifts</span>
+              <h3 class="p-title">Multi-Tier ₹10, ₹20, ₹50 &amp; ₹100 Fan Currency Bouquet with Pink Bow</h3>
+            </div>
+          </article>
+          <article class="p-card">
+            <a class="p-media" href="#product-pkk57" style="text-decoration:none">
+              <img src="assets/products/pkk57-400w.webp" alt="Pearl-Bordered Standing ₹500 Shagun Cash &amp; Floral Frame Tray — custom gifting creation by Pittara Khushiyan Ka" width="400" height="716" loading="lazy" decoding="async">
+            </a>
+            <div class="p-body">
+              <span class="p-cat">Shagun &amp; Money Gifts</span>
+              <h3 class="p-title">Pearl-Bordered Standing ₹500 Shagun Cash &amp; Floral Frame Tray</h3>
+            </div>
+          </article>
+          <article class="p-card">
+            <a class="p-media" href="#product-pkk182" style="text-decoration:none">
+              <img src="assets/products/pkk182-400w.webp" alt="Royal Pink &amp; Gold “Happy Lohri” Potli, Candle Urli &amp; Jar Hamper Tray — custom gifting creation by Pittara Khushiyan Ka" width="400" height="400" loading="lazy" decoding="async">
+            </a>
+            <div class="p-body">
+              <span class="p-cat">Festive &amp; Snack Hampers</span>
+              <h3 class="p-title">Royal Pink &amp; Gold “Happy Lohri” Potli, Candle Urli &amp; Jar Hamper Tray</h3>
+            </div>
+          </article>
+          <article class="p-card">
+            <a class="p-media" href="#product-pkk179" style="text-decoration:none">
+              <img src="assets/products/pkk179-400w.webp" alt="“Happy Anniversary” Butterfly Balloon Arch, Couple Photos &amp; Piñata Cake Tray — custom gifting creation by Pittara Khushiyan Ka" width="400" height="476" loading="lazy" decoding="async">
+            </a>
+            <div class="p-body">
+              <span class="p-cat">Personalised &amp; Occasion Gifts</span>
+              <h3 class="p-title">“Happy Anniversary” Butterfly Balloon Arch, Couple Photos &amp; Piñata Cake Tray</h3>
+            </div>
+          </article>
+          <article class="p-card">
+            <a class="p-media" href="#product-pkk68" style="text-decoration:none">
+              <img src="assets/products/pkk68-400w.webp" alt="5-Compartment Pearl-Bordered Dry Fruits &amp; Dried Strawberries Tray — custom gifting creation by Pittara Khushiyan Ka" width="400" height="716" loading="lazy" decoding="async">
+            </a>
+            <div class="p-body">
+              <span class="p-cat">Dry Fruit Platters</span>
+              <h3 class="p-title">5-Compartment Pearl-Bordered Dry Fruits &amp; Dried Strawberries Tray</h3>
+            </div>
+          </article>
+          <article class="p-card">
+            <a class="p-media" href="#product-pkk55" style="text-decoration:none">
+              <img src="assets/products/pkk55-400w.webp" alt="Embroidered Teal Suit &amp; Bridal Trousseau Hamper Box — custom gifting creation by Pittara Khushiyan Ka" width="400" height="716" loading="lazy" decoding="async">
+            </a>
+            <div class="p-body">
+              <span class="p-cat">Wedding &amp; Trousseau</span>
+              <h3 class="p-title">Embroidered Teal Suit &amp; Bridal Trousseau Hamper Box</h3>
+            </div>
+          </article>
+          <article class="p-card">
+            <a class="p-media" href="#product-pkk02" style="text-decoration:none">
+              <img src="assets/products/pkk02-400w.webp" alt="Groom’s Suit Trousseau Packing Box — custom gifting creation by Pittara Khushiyan Ka" width="400" height="716" loading="lazy" decoding="async">
+            </a>
+            <div class="p-body">
+              <span class="p-cat">Wedding &amp; Trousseau</span>
+              <h3 class="p-title">Groom’s Suit Trousseau Packing Box</h3>
+            </div>
+          </article>
+          <article class="p-card">
+            <a class="p-media" href="#product-pkk177" style="text-decoration:none">
+              <img src="assets/products/pkk177-400w.webp" alt="“Paru” Personalized Heart Piñata Cake with Sprinkles &amp; Nut Toppings (intact view) — custom gifting creation by Pittara Khushiyan Ka" width="400" height="400" loading="lazy" decoding="async">
+            </a>
+            <div class="p-body">
+              <span class="p-cat">Cakes &amp; Piñata Cakes</span>
+              <h3 class="p-title">“Paru” Personalized Heart Piñata Cake with Sprinkles &amp; Nut Toppings</h3>
+            </div>
+          </article>
+          <article class="p-card">
+            <a class="p-media" href="#product-pkk27" style="text-decoration:none">
+              <img src="assets/products/pkk27-400w.webp" alt="“Damad Ji” Groom Suit &amp; Complete Grooming Trousseau Box — custom gifting creation by Pittara Khushiyan Ka" width="400" height="716" loading="lazy" decoding="async">
+            </a>
+            <div class="p-body">
+              <span class="p-cat">Wedding &amp; Trousseau</span>
+              <h3 class="p-title">“Damad Ji” Groom Suit &amp; Complete Grooming Trousseau Box</h3>
+            </div>
+          </article>
+          <article class="p-card">
+            <a class="p-media" href="#product-pkk01" style="text-decoration:none">
+              <img src="assets/products/pkk01-400w.webp" alt="Palki Cash &amp; Jewellery Shagun Tray — custom gifting creation by Pittara Khushiyan Ka" width="400" height="716" loading="lazy" decoding="async">
+            </a>
+            <div class="p-body">
+              <span class="p-cat">Shagun &amp; Money Gifts</span>
+              <h3 class="p-title">Palki Cash &amp; Jewellery Shagun Tray</h3>
+            </div>
+          </article>
+      </div>
+    </section>
   </main>
+
+  <section class="faq-section" aria-labelledby="faq-heading">
+    <div class="faq-shell">
+      <div class="sec-eyebrow">Ordering &amp; Customisation Guide</div>
+      <h2 class="sec-title" id="faq-heading">Frequently Asked Questions</h2>
+      <p class="sec-sub">Everything you need to know about ordering customised gift hampers, shagun trays, cakes &amp; wedding trousseau from Pittara Khushiyan Ka in Bathinda.</p>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>What products does Pittara Khushiyan Ka (PKK) offer in Bathinda?</summary>
+          <p>Pittara Khushiyan Ka (PKK) in Bathinda, Punjab crafts custom luxury gift hampers, shagun cash trays, money bouquets, eggless dry-fruit and heart piñata cakes, dry-fruit platters, baby and newborn wardrobe hampers, wedding trousseau packing, and festive or corporate gifting.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Are all gift hampers, shagun trays, and cakes customisable?</summary>
+          <p>Yes. Every hamper, shagun tray, money bouquet, trousseau box, and cake is made to order and customised to your colour theme, budget, names, photos, and occasion preferences.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I check prices and place an order with Pittara Khushiyan Ka?</summary>
+          <p>Tap Enquire on WhatsApp on any product card (or shortlist multiple designs using the heart button and tap Enquire All) to message Diksha (+91 94654 05026) or Rudra (+91 98787 71090) directly with your selected product links.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you handle bulk wedding trousseau packing and festive hampers?</summary>
+          <p>Yes. We take bulk orders for wedding trousseau packing, baby announcements, Lohri, Diwali, Rakhi, birthday return gifts, and corporate gifting across Bathinda and Punjab.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where is Pittara Khushiyan Ka located?</summary>
+          <p>Pittara Khushiyan Ka is a custom luxury gifting studio based in Bathinda, Punjab, India, serving Bathinda, nearby cities across Punjab, and custom orders across India.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I share multiple shortlisted creations in one WhatsApp message?</summary>
+          <p>Yes. Tap the heart icon on any products you like, then click Enquire All or View Page in the bottom shortlist bar to generate a single link showing all your chosen designs together.</p>
+        </details>
+      </div>
+    </div>
+  </section>
 
   <footer class="site-footer">
     <div class="footer-inner">
