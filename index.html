@@ -170,7 +170,93 @@
         "reviewCount": 25,
         "bestRating": "5",
         "worstRating": "1"
-      }
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Anu Garg"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "reviewBody": "Bahut hi badhiya experience aur zabardast quality! Diksha ji ka kaam kaafi creative hai aur delivery bhi time par mili. Thanku dear bahut sunder bouquet 💐 banaya hai 💕💞"
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Pooja Bansal"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "reviewBody": "I must say , these cakes are very delicious 😋 Everyone must try them ...."
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Jayesh Bansal"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "reviewBody": "Good quality and variety of items for a reasonable prices leaves u always satisfied so,10/10"
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Ridit Goyal"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "reviewBody": "Very good quality products nice collection"
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Pammi Rani"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "reviewBody": "Very good experience very tasty food"
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Rom Jain"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "reviewBody": "Very tasty cake🥰🥰"
+        }
+      ]
     },
     {
       "@type": "WebSite",
@@ -2596,6 +2682,384 @@
       object-fit: contain;
     }
 
+
+    /* Batch 4: Upgraded Customer Reviews & Homepage Social-Proof Strip */
+    .trust-item-btn {
+      background: rgba(232, 199, 121, 0.14);
+      border: 1px solid rgba(232, 199, 121, 0.48);
+      color: #f6e0a5;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
+    }
+    .trust-item-btn:hover {
+      background: rgba(232, 199, 121, 0.26);
+      border-color: rgba(232, 199, 121, 0.85);
+      transform: translateY(-1px);
+    }
+
+    /* Homepage Featured Customer Love Strip */
+    .home-rev-section {
+      margin-top: 38px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+    }
+    .home-rev-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .home-rev-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .home-rev-nav {
+      display: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--ink);
+      font-size: 18px;
+      font-weight: 700;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.16s ease, background-color 0.16s ease;
+    }
+    .home-rev-nav:hover {
+      border-color: var(--gold);
+      background: var(--pink);
+    }
+    @media (min-width: 768px) {
+      .home-rev-nav { display: inline-flex; }
+    }
+    .home-rev-track {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(275px, 82%);
+      gap: 14px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding: 4px 2px 12px;
+      scrollbar-width: thin;
+      -webkit-overflow-scrolling: touch;
+    }
+    @media (min-width: 640px) {
+      .home-rev-track { grid-auto-columns: minmax(300px, 44%); }
+    }
+    @media (min-width: 980px) {
+      .home-rev-track { grid-auto-columns: minmax(320px, 31.8%); }
+    }
+    .home-rev-card {
+      scroll-snap-align: start;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .home-rev-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+      box-shadow: var(--shadow-md);
+    }
+    .home-rev-quote {
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 14.5px;
+      line-height: 1.5;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .home-rev-foot {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px dashed var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .home-rev-thumb {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px 4px 4px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--bg-soft);
+      color: var(--ink-soft);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: zoom-in;
+      transition: border-color 0.16s ease, background-color 0.16s ease;
+    }
+    .home-rev-thumb:hover {
+      border-color: var(--gold);
+      background: var(--pink);
+    }
+    .home-rev-thumb img {
+      width: 34px;
+      height: 34px;
+      border-radius: 7px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Reviews Tab: Summary Breakdown Card */
+    .rev-hero-card {
+      background: linear-gradient(135deg, var(--gold-soft), var(--card));
+      border: 1.5px solid var(--gold);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+    @media (min-width: 720px) {
+      .rev-hero-card { grid-template-columns: minmax(220px, 0.9fr) 1.2fr; gap: 24px; }
+    }
+    .rev-score-col {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .rev-big-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .rev-big-num {
+      font-family: var(--serif);
+      font-size: 42px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--ink);
+    }
+    .rev-big-out {
+      font-size: 15px;
+      color: var(--mut);
+      font-weight: 600;
+    }
+    .rev-source-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .rev-src-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      color: var(--ink-soft);
+    }
+    .rev-src-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex: none;
+    }
+    .rev-bars-col {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .rev-bar-row {
+      display: grid;
+      grid-template-columns: 36px 1fr 34px;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-soft);
+    }
+    .rev-bar-track {
+      height: 9px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+    .rev-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #d8b562, #c9a24b);
+      transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Reviews Controls Bar */
+    .rev-controls-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .rev-controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .rev-controls-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Polished Review Card Internals */
+    .rev-card-head {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+    .rev-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.03em;
+      color: #fffaf0;
+      flex: none;
+      border: 1.5px solid rgba(201, 162, 75, 0.6);
+      box-shadow: var(--shadow-sm);
+    }
+    .rev-meta-col {
+      min-width: 0;
+      flex: 1;
+    }
+    .rev-who {
+      font-weight: 700;
+      font-size: 15.5px;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+    .rev-sub-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .rev-stars-sm {
+      color: var(--gold);
+      font-size: 15px;
+      letter-spacing: 1.5px;
+      line-height: 1;
+    }
+    .rev-verified-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--wa);
+      background: rgba(22, 121, 64, 0.1);
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+    .rev-quote-box {
+      position: relative;
+      margin: 0;
+      padding: 10px 12px 10px 14px;
+      border-left: 3px solid var(--gold);
+      background: var(--bg-soft);
+      border-radius: 0 10px 10px 0;
+      color: var(--ink-soft);
+      font-size: 14.5px;
+      line-height: 1.55;
+    }
+    .rev-rating-only {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--mut);
+      background: var(--bg-soft);
+      border: 1px dashed var(--line);
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+    .rev-shot-btn {
+      position: relative;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--bg-soft);
+      cursor: zoom-in;
+      align-self: flex-start;
+      max-width: 100%;
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+    .rev-shot-btn:hover {
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+    .rev-shot-zoom {
+      position: absolute;
+      right: 7px;
+      bottom: 7px;
+      background: rgba(10, 18, 34, 0.78);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      pointer-events: none;
+    }
+    .rev-card-foot {
+      margin-top: auto;
+      padding-top: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .lb-rev-quote {
+      margin: 6px 0 0;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: #e4e9f5;
+      max-width: 560px;
+    }
+
     /* Links & Contact Section */
     .links-grid {
       display: grid;
@@ -4018,6 +4482,7 @@
           <span class="trust-item"><span class="trust-dot" aria-hidden="true">✦</span> 195 Handcrafted Creations</span>
           <span class="trust-item"><span class="trust-dot" aria-hidden="true">✦</span> Highly Customisable</span>
           <span class="trust-item"><span class="trust-dot" aria-hidden="true">✦</span> Direct WhatsApp Consultation</span>
+          <a href="#reviews" class="trust-item trust-item-btn" style="text-decoration:none"><span class="trust-dot" aria-hidden="true">★</span> 5.0 Rated (25 Reviews)</a>
         </div>
       </div>
     </section>
@@ -4148,6 +4613,8 @@
       shortlistIds: [],
       sharedSelectionIds: null,
       reviewFilter: "all",
+      reviewSort: "featured",
+      reviewTextOnly: false,
       managerOpen: false,
       embedNewPhotosInExport: false,
       newProductPhotos: [],
@@ -5372,6 +5839,9 @@
       }
       var biz = state.data.business;
       var count = state.data.products.length;
+      var revList = state.data.reviews || [];
+      var revCount = revList.length;
+      var revAvg = revCount ? (revList.reduce(function (a, r) { return a + (Number(r.stars) || 5); }, 0) / revCount).toFixed(1) : "5.0";
       slot.innerHTML =
         '<section class="hero" aria-label="Brand introduction">' +
           '<div class="hero-inner">' +
@@ -5388,6 +5858,7 @@
               '<span class="trust-item"><span class="trust-dot" aria-hidden="true">✦</span> ' + count + ' Handcrafted Creations</span>' +
               '<span class="trust-item"><span class="trust-dot" aria-hidden="true">✦</span> Highly Customisable</span>' +
               '<span class="trust-item"><span class="trust-dot" aria-hidden="true">✦</span> Direct WhatsApp Consultation</span>' +
+              (revCount ? '<button type="button" class="trust-item trust-item-btn" id="hero-reviews-btn" aria-label="View ' + revCount + ' verified customer reviews"><span class="trust-dot" aria-hidden="true">★</span> ' + esc(revAvg) + ' Rated (' + revCount + ' Reviews)</button>' : '') +
             '</div>' +
           '</div>' +
         '</section>';
@@ -5410,6 +5881,14 @@
       if (heroBtn) {
         heroBtn.addEventListener("click", function () {
           openEnquiryModal(null, heroBtn);
+        });
+      }
+      var heroRevBtn = $("hero-reviews-btn");
+      if (heroRevBtn) {
+        heroRevBtn.addEventListener("click", function () {
+          state.tab = "reviews";
+          renderAll();
+          window.scrollTo({ top: 0, behavior: "smooth" });
         });
       }
       bindMagneticButtons(slot);
@@ -5821,7 +6300,8 @@
             '</div>' +
           '</div>' +
           '<div id="gallery-grid-mount">' + buildWorkGridHtml(filtered, products.length) + '</div>' +
-        '</section>';
+        '</section>' +
+        renderHomeReviewsStripHtml();
       return html;
     }
 
@@ -5938,37 +6418,225 @@
       });
     }
 
-    /* Render Reviews Section */
+    /* Render Reviews Section (Batch 4 Upgraded) */
+    function getReviewInitials(name) {
+      var clean = String(name || "").replace(/\([^)]*\)/g, "").trim();
+      if (!clean) return "PK";
+      var parts = clean.split(/[\s._-]+/).filter(Boolean);
+      if (parts.length >= 2) {
+        return (parts[0].charAt(0) + parts[1].charAt(0)).toUpperCase();
+      }
+      return clean.slice(0, 2).toUpperCase();
+    }
+
+    function getReviewNumericId(id) {
+      var m = String(id || "").match(/(\d+)$/);
+      return m ? parseInt(m[1], 10) : 0;
+    }
+
+    function isShowcaseCaption(r) {
+      var t = String((r && r.text) || "").trim().toLowerCase();
+      return t.indexOf("happy customer photo with ") === 0;
+    }
+
+    function isWrittenCustomerReview(r) {
+      var t = String((r && r.text) || "").trim();
+      return Boolean(t && !isShowcaseCaption(r));
+    }
+
+    function getSortedFilteredReviews() {
+      var reviews = (state.data && state.data.reviews) ? state.data.reviews.slice() : [];
+      var filtered = reviews.filter(function (r) {
+        var srcOk = state.reviewFilter === "all" || r.source === state.reviewFilter;
+        if (!srcOk) return false;
+        if (state.reviewTextOnly) return isWrittenCustomerReview(r);
+        return true;
+      });
+
+      if (state.reviewSort === "newest") {
+        filtered.sort(function (a, b) { return getReviewNumericId(b.id) - getReviewNumericId(a.id); });
+      } else if (state.reviewSort === "oldest") {
+        filtered.sort(function (a, b) { return getReviewNumericId(a.id) - getReviewNumericId(b.id); });
+      } else {
+        /* Featured: detailed written customer quotes first, then photo showcases, then rating-only */
+        var seenText = {};
+        var dupMap = {};
+        filtered.forEach(function (r) {
+          var key = String(r.text || "").trim().toLowerCase();
+          if (key && seenText[key]) dupMap[r.id] = true;
+          else if (key) seenText[key] = true;
+        });
+        var scoreRev = function (r) {
+          var t = String(r.text || "").trim();
+          var base = 0;
+          if (t && !isShowcaseCaption(r)) {
+            base = dupMap[r.id] ? 150 : 300;
+            base += Math.min(120, t.length);
+            if (r.source === "Google") base += 25;
+            if (r.referenceUrl) base += 15;
+          } else if (isShowcaseCaption(r)) {
+            base = 120;
+          } else {
+            base = 40;
+          }
+          return base;
+        };
+        filtered.sort(function (a, b) {
+          var diff = scoreRev(b) - scoreRev(a);
+          return diff !== 0 ? diff : (getReviewNumericId(b.id) - getReviewNumericId(a.id));
+        });
+      }
+      return filtered;
+    }
+
+    function getFeaturedHomeReviews(limit) {
+      var reviews = (state.data && state.data.reviews) ? state.data.reviews.slice() : [];
+      var seenQuotes = {};
+      var candidates = [];
+      reviews.forEach(function (r) {
+        if (!isWrittenCustomerReview(r)) return;
+        var norm = String(r.text || "").trim().toLowerCase();
+        if (seenQuotes[norm]) return;
+        seenQuotes[norm] = true;
+        candidates.push(r);
+      });
+      candidates.sort(function (a, b) {
+        var sa = Math.min(160, (a.text || "").length) + (a.source === "Google" ? 20 : 0) + (a.screenshot ? 20 : 0);
+        var sb = Math.min(160, (b.text || "").length) + (b.source === "Google" ? 20 : 0) + (b.screenshot ? 20 : 0);
+        return sb - sa;
+      });
+      return candidates.slice(0, limit || 6);
+    }
+
+    function renderHomeReviewsStripHtml() {
+      var allRevs = (state.data && state.data.reviews) ? state.data.reviews : [];
+      if (!allRevs.length) return "";
+      var featured = getFeaturedHomeReviews(6);
+      if (!featured.length) return "";
+      var sum = allRevs.reduce(function (acc, r) { return acc + (Number(r.stars) || 5); }, 0);
+      var avg = (sum / allRevs.length).toFixed(1);
+
+      return (
+        '<section class="home-rev-section" aria-labelledby="home-rev-heading">' +
+          '<div class="home-rev-head">' +
+            '<div>' +
+              '<div class="sec-eyebrow">Verified Customer Love • ' + esc(avg) + ' ★ (' + allRevs.length + ' Reviews)</div>' +
+              '<h2 class="sec-title" id="home-rev-heading">What Our Customers Say</h2>' +
+            '</div>' +
+            '<div class="home-rev-actions">' +
+              '<button type="button" class="home-rev-nav" id="home-rev-prev" aria-label="Scroll reviews left">‹</button>' +
+              '<button type="button" class="home-rev-nav" id="home-rev-next" aria-label="Scroll reviews right">›</button>' +
+              '<button type="button" class="btn btn-gold btn-sm" id="home-view-all-revs">View All ' + allRevs.length + ' Reviews →</button>' +
+            '</div>' +
+          '</div>' +
+          '<div class="home-rev-track" id="home-rev-track">' +
+            featured.map(function (r) {
+              var badgeColor = SOURCE_COLORS[r.source] || "#525d73";
+              var hasSafeShot = Boolean(r.screenshot && sanitizeImageSrc(r.screenshot));
+              return (
+                '<article class="home-rev-card">' +
+                  '<div class="rev-card-head">' +
+                    '<span class="rev-avatar" style="background:' + badgeColor + '" aria-hidden="true">' + esc(getReviewInitials(r.who)) + '</span>' +
+                    '<div class="rev-meta-col">' +
+                      '<div class="rev-who">' + esc(r.who) + '</div>' +
+                      '<div class="rev-sub-row">' +
+                        '<span class="rev-stars-sm" aria-label="' + (r.stars || 5) + ' out of 5 stars">' + renderStarsText(r.stars || 5) + '</span>' +
+                        '<span class="src-badge" style="background:' + badgeColor + ';font-size:10.5px;padding:2px 7px">' + esc(r.source || "Verified") + '</span>' +
+                      '</div>' +
+                    '</div>' +
+                  '</div>' +
+                  '<p class="home-rev-quote">“' + esc(r.text) + '”</p>' +
+                  '<div class="home-rev-foot">' +
+                    (hasSafeShot
+                      ? '<button type="button" class="home-rev-thumb" data-home-rev-lb="' + esc(r.id) + '" aria-label="View review screenshot from ' + esc(r.who) + '"><span>View screenshot</span></button>'
+                      : '<span class="rev-verified-tag">✓ Verified Feedback</span>') +
+                    '<span class="rev-verified-tag">✓ Verified</span>' +
+                  '</div>' +
+                '</article>'
+              );
+            }).join("") +
+          '</div>' +
+        '</section>'
+      );
+    }
+
+    function hydrateHomeReviewThumbs() {
+      var byId = {};
+      (state.data.reviews || []).forEach(function (r) { byId[r.id] = r; });
+      $("main-content").querySelectorAll("button.home-rev-thumb[data-home-rev-lb]").forEach(function (btn) {
+        var r = byId[btn.dataset.homeRevLb];
+        if (!r || !r.screenshot) return;
+        var imgEl = createSafeImg({
+          src: r.screenshot,
+          alt: "",
+          loading: "lazy",
+          decoding: "async"
+        });
+        if (imgEl) {
+          btn.insertBefore(imgEl, btn.firstChild);
+        }
+      });
+    }
+
     function renderReviewsView() {
       var links = state.data.business.links;
       var safeGoogleRev = sanitizeExternalUrl(links.googleReview, "google") || "#";
       var safeGoogleBiz = sanitizeExternalUrl(links.googleBusiness, "google") || "#";
       var reviews = state.data.reviews || [];
-      var filtered = reviews.filter(function (r) {
-        return state.reviewFilter === "all" || r.source === state.reviewFilter;
+      var filtered = getSortedFilteredReviews();
+      var writtenTotal = reviews.filter(isWrittenCustomerReview).length;
+
+      var starBuckets = { 5: 0, 4: 0, 3: 0, 2: 0, 1: 0 };
+      var srcCounts = { Google: 0, Instagram: 0, WhatsApp: 0 };
+      var starSum = 0;
+      reviews.forEach(function (r) {
+        var st = Math.max(1, Math.min(5, Math.round(Number(r.stars) || 5)));
+        starBuckets[st] = (starBuckets[st] || 0) + 1;
+        starSum += st;
+        if (srcCounts[r.source] !== undefined) srcCounts[r.source]++;
       });
+      var avgScore = reviews.length ? (starSum / reviews.length).toFixed(1) : "5.0";
 
       var html = renderManagerHtml();
       html +=
         '<section aria-labelledby="reviews-heading">' +
           '<div class="sec-head">' +
             '<div>' +
-              '<div class="sec-eyebrow">Customer Love</div>' +
+              '<div class="sec-eyebrow">Verified Customer Love</div>' +
               '<h2 class="sec-title" id="reviews-heading">Customer Reviews</h2>' +
-              '<p class="sec-sub">Genuine feedback shared by our customers on Google, WhatsApp, and Instagram.</p>' +
+              '<p class="sec-sub">Genuine feedback and screenshots shared by our customers on Google, WhatsApp, and Instagram.</p>' +
             '</div>' +
           '</div>' +
 
           (reviews.length
-            ? (function () {
-                var sum = reviews.reduce(function (acc, r) { return acc + (Number(r.stars) || 5); }, 0);
-                var avg = (sum / reviews.length).toFixed(1);
-                return '<div class="rev-summary-bar">' +
-                  '<span class="rev-summary-score"><span class="rev-stars" aria-hidden="true">★★★★★</span> ' + esc(avg) + ' / 5.0</span>' +
-                  '<span class="rev-summary-meta">Based on ' + reviews.length + ' Verified Reviews across Google, Instagram &amp; WhatsApp</span>' +
-                '</div>';
-              })()
+            ? '<div class="rev-hero-card" aria-label="Overall rating breakdown">' +
+                '<div class="rev-score-col">' +
+                  '<div class="rev-big-row"><span class="rev-big-num">' + esc(avgScore) + '</span><span class="rev-big-out">/ 5.0</span></div>' +
+                  '<div class="rev-stars" aria-label="' + esc(avgScore) + ' out of 5 stars">★★★★★</div>' +
+                  '<div class="rev-summary-meta">Based on <strong>' + reviews.length + ' Verified Reviews</strong></div>' +
+                  '<div class="rev-source-pills">' +
+                    ALLOWED_REVIEW_SOURCES.map(function (src) {
+                      var c = SOURCE_COLORS[src] || "#525d73";
+                      return '<span class="rev-src-pill"><span class="rev-src-dot" style="background:' + c + '"></span>' + src + ': ' + (srcCounts[src] || 0) + '</span>';
+                    }).join("") +
+                  '</div>' +
+                '</div>' +
+                '<div class="rev-bars-col" aria-label="Star distribution">' +
+                  [5, 4, 3, 2, 1].map(function (star) {
+                    var cnt = starBuckets[star] || 0;
+                    var pct = reviews.length ? Math.round((cnt / reviews.length) * 100) : 0;
+                    return (
+                      '<div class="rev-bar-row">' +
+                        '<span>' + star + ' ★</span>' +
+                        '<div class="rev-bar-track"><div class="rev-bar-fill" style="width:' + pct + '%"></div></div>' +
+                        '<span style="text-align:right">' + cnt + '</span>' +
+                      '</div>'
+                    );
+                  }).join("") +
+                '</div>' +
+              '</div>'
             : '') +
+
           '<div class="rev-cta-grid">' +
             '<a class="link-card" href="' + esc(safeGoogleRev) + '" target="_blank" rel="noopener noreferrer">' +
               '<span class="link-ic" style="background:#e8a100">' + SVG.star + '</span>' +
@@ -5980,23 +6648,35 @@
             '</a>' +
           '</div>' +
 
-          '<div class="chips" role="group" aria-label="Filter reviews by source">' +
-            ["all", "WhatsApp", "Instagram", "Google"].map(function (src) {
-              var label = src === "all" ? "All Sources" : src;
-              var cnt = src === "all" ? reviews.length : reviews.filter(function (r) { return r.source === src; }).length;
-              return '<button type="button" class="chip" data-rfilter="' + src + '" aria-pressed="' + (state.reviewFilter === src) + '">' + label + ' <span class="chip-cnt">(' + cnt + ')</span></button>';
-            }).join("") +
+          '<div class="rev-controls-card">' +
+            '<div class="rev-controls-row">' +
+              '<div class="chips" role="group" aria-label="Filter reviews by source">' +
+                ["all", "Google", "Instagram", "WhatsApp"].map(function (src) {
+                  var label = src === "all" ? "All Sources" : src;
+                  var cnt = src === "all" ? reviews.length : reviews.filter(function (r) { return r.source === src; }).length;
+                  return '<button type="button" class="chip" data-rfilter="' + src + '" aria-pressed="' + (state.reviewFilter === src) + '">' + label + ' <span class="chip-cnt">(' + cnt + ')</span></button>';
+                }).join("") +
+              '</div>' +
+              '<div class="rev-controls-right">' +
+                '<button type="button" class="chip" id="rev-text-only-toggle" aria-pressed="' + state.reviewTextOnly + '">💬 Written Only <span class="chip-cnt">(' + writtenTotal + ')</span></button>' +
+                '<select id="rev-sort-select" class="sort-select" aria-label="Sort reviews">' +
+                  '<option value="featured"' + (state.reviewSort === "featured" ? ' selected' : '') + '>Detailed First</option>' +
+                  '<option value="newest"' + (state.reviewSort === "newest" ? ' selected' : '') + '>Newest First</option>' +
+                  '<option value="oldest"' + (state.reviewSort === "oldest" ? ' selected' : '') + '>Oldest First</option>' +
+                '</select>' +
+              '</div>' +
+            '</div>' +
           '</div>';
 
       if (!filtered.length) {
         html +=
           '<div class="empty-state">' +
             '<div class="empty-icon" aria-hidden="true">⭐</div>' +
-            '<h3>' + (reviews.length ? 'No ' + esc(state.reviewFilter) + ' reviews published yet' : 'No customer reviews published here yet') + '</h3>' +
-            '<p>We only publish genuine customer feedback shared with permission. Have you ordered from Pittara Khushiyan Ka? We would truly love to hear from you on Google!</p>' +
+            '<h3>' + (reviews.length ? 'No matching reviews for this filter' : 'No customer reviews published here yet') + '</h3>' +
+            '<p>Try switching back to All Sources or turning off Written Only — or share your own gifting experience with us on Google!</p>' +
             '<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">' +
-              '<a class="btn btn-gold" href="' + esc(safeGoogleRev) + '" target="_blank" rel="noopener noreferrer">Write a Google Review</a>' +
-              '<a class="btn btn-pink" href="' + esc(safeGoogleBiz) + '" target="_blank" rel="noopener noreferrer">Open Google Page</a>' +
+              (reviews.length ? '<button type="button" class="btn btn-gold" id="rev-reset-filters">Show All ' + reviews.length + ' Reviews</button>' : '') +
+              '<a class="btn btn-pink" href="' + esc(safeGoogleRev) + '" target="_blank" rel="noopener noreferrer">Write a Google Review</a>' +
             '</div>' +
           '</div>';
       } else {
@@ -6005,19 +6685,28 @@
           var hasSafeShot = Boolean(r.screenshot && sanitizeImageSrc(r.screenshot));
           var safeRefUrl = r.referenceUrl ? (sanitizeExternalUrl(r.referenceUrl, "instagram") || sanitizeExternalUrl(r.referenceUrl, "google")) : "";
           var refLabel = safeRefUrl ? (safeRefUrl.indexOf("instagram.com") !== -1 ? "View Post on Instagram" : "View Original Google Review") : "";
+          var hasText = Boolean(r.text && r.text.trim());
           return (
             '<article class="rev-card">' +
-              '<div class="rev-top">' +
-                '<div class="rev-stars" aria-label="' + (r.stars || 5) + ' out of 5 stars">' + renderStarsText(r.stars || 5) + '</div>' +
+              '<div class="rev-card-head">' +
+                '<span class="rev-avatar" style="background:' + badgeColor + '" aria-hidden="true">' + esc(getReviewInitials(r.who)) + '</span>' +
+                '<div class="rev-meta-col">' +
+                  '<div class="rev-who">' + esc(r.who) + '</div>' +
+                  '<div class="rev-sub-row">' +
+                    '<span class="rev-stars-sm" aria-label="' + (r.stars || 5) + ' out of 5 stars">' + renderStarsText(r.stars || 5) + '</span>' +
+                    '<span class="rev-verified-tag">✓ Verified</span>' +
+                  '</div>' +
+                '</div>' +
                 '<span class="src-badge" style="background:' + badgeColor + '">' + esc(r.source || "Verified") + '</span>' +
               '</div>' +
-              '<div class="rev-who">' + esc(r.who) + '</div>' +
-              (r.text ? '<p class="rev-text">“' + esc(r.text) + '”</p>' : '') +
+              (hasText
+                ? '<blockquote class="rev-quote-box">“' + esc(r.text) + '”</blockquote>'
+                : '<span class="rev-rating-only">★ Verified 5-Star ' + esc(r.source || "Customer") + ' Rating</span>') +
               (hasSafeShot
-                ? '<button type="button" class="rev-shot-btn" data-rev-lb="' + esc(r.id) + '" aria-label="View review screenshot from ' + esc(r.who) + '"></button>'
+                ? '<button type="button" class="rev-shot-btn" data-rev-lb="' + esc(r.id) + '" aria-label="View full-screen review screenshot from ' + esc(r.who) + '"><span class="rev-shot-zoom" aria-hidden="true">' + SVG.zoom + ' Zoom</span></button>'
                 : '') +
               (safeRefUrl
-                ? '<a class="btn btn-pink btn-sm" style="align-self:flex-start" href="' + esc(safeRefUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(refLabel) + '</a>'
+                ? '<div class="rev-card-foot"><a class="btn btn-pink btn-sm" href="' + esc(safeRefUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(refLabel) + '</a></div>'
                 : '') +
               (state.managerOpen
                 ? '<div style="display:flex;gap:8px;margin-top:auto;padding-top:6px;border-top:1px dashed var(--line)">' +
@@ -6047,7 +6736,7 @@
           decoding: "async"
         });
         if (imgEl) {
-          btn.appendChild(imgEl);
+          btn.insertBefore(imgEl, btn.firstChild);
           attachSkeletonHandoff(btn, imgEl);
         }
       });
@@ -6111,10 +6800,20 @@
       openModal("lightbox-modal", triggerEl);
     }
 
-    function openReviewLightbox(reviewId, triggerEl) {
-      var rev = state.data.reviews.filter(function (r) { return r.id === reviewId; })[0];
-      if (!rev || !sanitizeImageSrc(rev.screenshot)) return;
-      state.lightbox = { type: "review", review: rev };
+    function openReviewLightbox(reviewId, triggerEl, customList) {
+      var baseList = Array.isArray(customList) && customList.length ? customList : getSortedFilteredReviews();
+      var list = baseList.filter(function (r) { return r && sanitizeImageSrc(r.screenshot); });
+      var startIdx = -1;
+      for (var i = 0; i < list.length; i++) {
+        if (list[i].id === reviewId) { startIdx = i; break; }
+      }
+      if (startIdx === -1) {
+        var fallback = (state.data.reviews || []).filter(function (r) { return r.id === reviewId && sanitizeImageSrc(r.screenshot); })[0];
+        if (!fallback) return;
+        list = [fallback];
+        startIdx = 0;
+      }
+      state.lightbox = { type: "review", list: list, index: startIdx };
       renderLightboxContent();
       openModal("lightbox-modal", triggerEl);
     }
@@ -6124,13 +6823,30 @@
       if (!lb) return;
       var dlg = $("lb-dialog");
       if (lb.type === "review") {
-        var r = lb.review;
+        var list = lb.list || [];
+        var rIdx = Math.max(0, Math.min(list.length - 1, lb.index || 0));
+        lb.index = rIdx;
+        var r = list[rIdx];
+        if (!r) return;
+        var safeRefUrl = r.referenceUrl ? (sanitizeExternalUrl(r.referenceUrl, "instagram") || sanitizeExternalUrl(r.referenceUrl, "google")) : "";
+        var refLabel = safeRefUrl ? (safeRefUrl.indexOf("instagram.com") !== -1 ? "View on Instagram" : "View on Google") : "";
         dlg.innerHTML =
           '<div class="lb-stage" id="lb-stage-slot">' +
             '<button type="button" class="lb-close-abs" id="lb-close-btn" aria-label="Close full-screen viewer">✕</button>' +
+            (list.length > 1
+              ? '<button type="button" class="lb-nav-btn lb-prev" id="lb-prev-btn" aria-label="Previous review">‹</button>' +
+                '<button type="button" class="lb-nav-btn lb-next" id="lb-next-btn" aria-label="Next review">›</button>'
+              : '') +
           '</div>' +
           '<div class="lb-bar">' +
-            '<div class="lb-meta"><h2 id="lb-title">' + esc(r.who) + '</h2><small>' + esc(r.source) + ' Review • ' + renderStarsText(r.stars || 5) + '</small></div>' +
+            '<div class="lb-meta">' +
+              '<h2 id="lb-title">' + esc(r.who) + '</h2>' +
+              '<small>' + esc(r.source) + ' Review • ' + renderStarsText(r.stars || 5) + (list.length > 1 ? ' • ' + (rIdx + 1) + ' of ' + list.length : '') + '</small>' +
+              (r.text ? '<p class="lb-rev-quote">“' + esc(r.text) + '”</p>' : '') +
+            '</div>' +
+            (safeRefUrl
+              ? '<div class="lb-btns"><a class="btn btn-outline-light btn-sm" href="' + esc(safeRefUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(refLabel) + '</a></div>'
+              : '') +
           '</div>';
         var revImg = createSafeImg({
           src: r.screenshot,
@@ -6140,7 +6856,45 @@
           var revStage = $("lb-stage-slot");
           revStage.insertBefore(revImg, revStage.firstChild);
           attachSkeletonHandoff(revStage, revImg);
+          if (list.length > 1) {
+            var rHint = document.createElement("span");
+            rHint.className = "lb-swipe-hint";
+            rHint.setAttribute("aria-hidden", "true");
+            rHint.textContent = "‹ Swipe • " + (rIdx + 1) + "/" + list.length + " ›";
+            revStage.appendChild(rHint);
+
+            var rsx = 0, rsy = 0, rdx = 0, rSwiping = false;
+            revStage.addEventListener("touchstart", function (ev) {
+              if (ev.touches.length !== 1) return;
+              rsx = ev.touches[0].clientX;
+              rsy = ev.touches[0].clientY;
+              rdx = 0;
+              rSwiping = true;
+              revImg.style.transition = "none";
+            }, { passive: true });
+            revStage.addEventListener("touchmove", function (ev) {
+              if (!rSwiping || ev.touches.length !== 1) return;
+              var cx = ev.touches[0].clientX - rsx;
+              var cy = ev.touches[0].clientY - rsy;
+              if (Math.abs(cy) > Math.abs(cx) && Math.abs(cx) < 18) return;
+              rdx = cx;
+              revImg.style.transform = "translate3d(" + (rdx * 0.65).toFixed(1) + "px, 0, 0)";
+            }, { passive: true });
+            revStage.addEventListener("touchend", function () {
+              if (!rSwiping) return;
+              rSwiping = false;
+              revImg.style.transition = "transform 0.24s cubic-bezier(0.22, 1, 0.36, 1)";
+              if (Math.abs(rdx) > 45) {
+                lb.index = rdx < 0 ? (rIdx + 1) % list.length : (rIdx - 1 + list.length) % list.length;
+                renderLightboxContent();
+              } else {
+                revImg.style.transform = "";
+              }
+            }, { passive: true });
+          }
         }
+        if ($("lb-prev-btn")) $("lb-prev-btn").onclick = function () { lb.index = (rIdx - 1 + list.length) % list.length; renderLightboxContent(); };
+        if ($("lb-next-btn")) $("lb-next-btn").onclick = function () { lb.index = (rIdx + 1) % list.length; renderLightboxContent(); };
       } else {
         var p = lb.product;
         var imgs = p.images;
@@ -6672,6 +7426,26 @@
             }
           };
         }
+        hydrateHomeReviewThumbs();
+        var homeRevTrack = $("home-rev-track");
+        if ($("home-rev-prev") && homeRevTrack) {
+          $("home-rev-prev").onclick = function () { homeRevTrack.scrollBy({ left: -340, behavior: "smooth" }); };
+        }
+        if ($("home-rev-next") && homeRevTrack) {
+          $("home-rev-next").onclick = function () { homeRevTrack.scrollBy({ left: 340, behavior: "smooth" }); };
+        }
+        if ($("home-view-all-revs")) {
+          $("home-view-all-revs").onclick = function () {
+            state.tab = "reviews";
+            renderAll();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          };
+        }
+        main.querySelectorAll("[data-home-rev-lb]").forEach(function (btn) {
+          btn.onclick = function () {
+            openReviewLightbox(btn.dataset.homeRevLb, btn, getFeaturedHomeReviews(6));
+          };
+        });
       } else if (state.tab === "reviews") {
         hydrateReviewImages();
       }
@@ -6732,13 +7506,33 @@
         };
       });
 
-      /* Review source filter chips */
+      /* Review source filter chips, sort & written-only toggle */
       main.querySelectorAll("[data-rfilter]").forEach(function (btn) {
         btn.onclick = function () {
           state.reviewFilter = btn.dataset.rfilter;
           renderMainOnly();
         };
       });
+      if ($("rev-text-only-toggle")) {
+        $("rev-text-only-toggle").onclick = function () {
+          state.reviewTextOnly = !state.reviewTextOnly;
+          renderMainOnly();
+        };
+      }
+      if ($("rev-sort-select")) {
+        $("rev-sort-select").onchange = function (ev) {
+          state.reviewSort = ev.target.value;
+          renderMainOnly();
+        };
+      }
+      if ($("rev-reset-filters")) {
+        $("rev-reset-filters").onclick = function () {
+          state.reviewFilter = "all";
+          state.reviewTextOnly = false;
+          state.reviewSort = "featured";
+          renderMainOnly();
+        };
+      }
 
       /* Reviews lightbox & manager actions */
       main.querySelectorAll("[data-rev-lb]").forEach(function (btn) {
@@ -7156,6 +7950,15 @@
             renderLightboxContent();
           } else if (ev.key === "ArrowRight") {
             state.lightbox.index = (state.lightbox.index + 1) % len;
+            renderLightboxContent();
+          }
+        } else if (state.lightbox && state.lightbox.type === "review" && state.lightbox.list && state.lightbox.list.length > 1) {
+          var rLen = state.lightbox.list.length;
+          if (ev.key === "ArrowLeft") {
+            state.lightbox.index = (state.lightbox.index - 1 + rLen) % rLen;
+            renderLightboxContent();
+          } else if (ev.key === "ArrowRight") {
+            state.lightbox.index = (state.lightbox.index + 1) % rLen;
             renderLightboxContent();
           }
         }
