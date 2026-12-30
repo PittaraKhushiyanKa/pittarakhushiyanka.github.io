@@ -31,6 +31,7 @@
   },
   "categories": [
     "Shagun & Money Gifts",
+    "Cakes & Piñata Cakes",
     "Baby & Newborn Hampers",
     "Dry Fruit Platters",
     "Wedding & Trousseau",
@@ -134,6 +135,41 @@
       ]
     },
     {
+      "id": "pkk149",
+      "name": "Signature Round Dry Fruit & Tutti-Frutti Cake in Floral Handle Window Box",
+      "category": "Cakes & Piñata Cakes",
+      "instagramUrl": "",
+      "images": [
+        {
+          "src": "assets/products/pkk149.webp",
+          "thumb": "assets/products/pkk149-400w.webp",
+          "width": 1080,
+          "height": 1080,
+          "thumbWidth": 400,
+          "thumbHeight": 400,
+          "alt": "Signature Round Dry Fruit & Tutti-Frutti Cake in Floral Handle Window Box (top view) — custom gifting creation by Pittara Khushiyan Ka"
+        },
+        {
+          "src": "assets/products/pkk149-2.webp",
+          "thumb": "assets/products/pkk149-2-400w.webp",
+          "width": 1080,
+          "height": 1080,
+          "thumbWidth": 400,
+          "thumbHeight": 400,
+          "alt": "Signature Round Dry Fruit & Tutti-Frutti Cake in Floral Handle Window Box (unboxed view) — custom gifting creation by Pittara Khushiyan Ka"
+        },
+        {
+          "src": "assets/products/pkk149-3.webp",
+          "thumb": "assets/products/pkk149-3-400w.webp",
+          "width": 1080,
+          "height": 1080,
+          "thumbWidth": 400,
+          "thumbHeight": 400,
+          "alt": "Signature Round Dry Fruit & Tutti-Frutti Cake in Floral Handle Window Box (packaged box) — custom gifting creation by Pittara Khushiyan Ka"
+        }
+      ]
+    },
+    {
       "id": "pkk68",
       "name": "5-Compartment Pearl-Bordered Dry Fruits & Dried Strawberries Tray",
       "category": "Dry Fruit Platters",
@@ -185,6 +221,32 @@
       ]
     },
     {
+      "id": "pkk155",
+      "name": "Pink Sprinkled White Heart Piñata Cake Box with Mallet & Pink Bow",
+      "category": "Cakes & Piñata Cakes",
+      "instagramUrl": "",
+      "images": [
+        {
+          "src": "assets/products/pkk155.webp",
+          "thumb": "assets/products/pkk155-400w.webp",
+          "width": 1080,
+          "height": 1080,
+          "thumbWidth": 400,
+          "thumbHeight": 400,
+          "alt": "Pink Sprinkled White Heart Piñata Cake Box with Mallet & Pink Bow (gift box) — custom gifting creation by Pittara Khushiyan Ka"
+        },
+        {
+          "src": "assets/products/pkk155-2.webp",
+          "thumb": "assets/products/pkk155-2-400w.webp",
+          "width": 1080,
+          "height": 1080,
+          "thumbWidth": 400,
+          "thumbHeight": 400,
+          "alt": "Pink Sprinkled White Heart Piñata Cake Box with Mallet & Pink Bow (open box) — custom gifting creation by Pittara Khushiyan Ka"
+        }
+      ]
+    },
+    {
       "id": "pkk27",
       "name": "“Damad Ji” Groom Suit & Complete Grooming Trousseau Box",
       "category": "Wedding & Trousseau",
@@ -232,6 +294,23 @@
           "thumbWidth": 400,
           "thumbHeight": 716,
           "alt": "Princess Baby Wardrobe Hamper — custom gifting creation by Pittara Khushiyan Ka"
+        }
+      ]
+    },
+    {
+      "id": "pkk178",
+      "name": "Nut & Almond Topped Chocolate Loaf Cake with PKK By Diksha Standee",
+      "category": "Cakes & Piñata Cakes",
+      "instagramUrl": "https://www.instagram.com/p/Day2XBJPWMa/?jplx=NHJuc3pscWZvMXNi",
+      "images": [
+        {
+          "src": "assets/products/pkk178.webp",
+          "thumb": "assets/products/pkk178-400w.webp",
+          "width": 1000,
+          "height": 1000,
+          "thumbWidth": 400,
+          "thumbHeight": 400,
+          "alt": "Nut & Almond Topped Chocolate Loaf Cake with PKK By Diksha Standee — custom gifting creation by Pittara Khushiyan Ka"
         }
       ]
     },
@@ -459,7 +538,7 @@
     {
       "id": "pkk177",
       "name": "“Paru” Personalized Heart Piñata Cake with Sprinkles & Nut Toppings",
-      "category": "Personalised & Occasion Gifts",
+      "category": "Cakes & Piñata Cakes",
       "instagramUrl": "https://www.instagram.com/p/DbI4jo2iZsz/?cnvx=d3Nvbjc5ZDgzN3Y=",
       "images": [
         {
@@ -573,6 +652,32 @@
           "thumbWidth": 400,
           "thumbHeight": 533,
           "alt": "Black & Gold Wrapped Currency Bouquet with Yellow Sunflower — custom gifting creation by Pittara Khushiyan Ka"
+        }
+      ]
+    },
+    {
+      "id": "pkk162",
+      "name": "Chocolate, Pistachio, Almond & Choco-Chip Dry Fruit Loaf Cake",
+      "category": "Cakes & Piñata Cakes",
+      "instagramUrl": "",
+      "images": [
+        {
+          "src": "assets/products/pkk162.webp",
+          "thumb": "assets/products/pkk162-400w.webp",
+          "width": 1080,
+          "height": 1080,
+          "thumbWidth": 400,
+          "thumbHeight": 400,
+          "alt": "Chocolate, Pistachio, Almond & Choco-Chip Dry Fruit Loaf Cake (whole loaf) — custom gifting creation by Pittara Khushiyan Ka"
+        },
+        {
+          "src": "assets/products/pkk162-2.webp",
+          "thumb": "assets/products/pkk162-2-400w.webp",
+          "width": 1080,
+          "height": 1080,
+          "thumbWidth": 400,
+          "thumbHeight": 400,
+          "alt": "Chocolate, Pistachio, Almond & Choco-Chip Dry Fruit Loaf Cake (sliced view) — custom gifting creation by Pittara Khushiyan Ka"
         }
       ]
     },
@@ -777,23 +882,6 @@
           "thumbWidth": 400,
           "thumbHeight": 533,
           "alt": "Red Bow & Gold Ribbon Framed Rolled ₹10 Note Shagun Tray — custom gifting creation by Pittara Khushiyan Ka"
-        }
-      ]
-    },
-    {
-      "id": "pkk178",
-      "name": "Nut & Almond Topped Chocolate Loaf Cake with PKK By Diksha Standee",
-      "category": "Festive & Snack Hampers",
-      "instagramUrl": "https://www.instagram.com/p/Day2XBJPWMa/?jplx=NHJuc3pscWZvMXNi",
-      "images": [
-        {
-          "src": "assets/products/pkk178.webp",
-          "thumb": "assets/products/pkk178-400w.webp",
-          "width": 1000,
-          "height": 1000,
-          "thumbWidth": 400,
-          "thumbHeight": 400,
-          "alt": "Nut & Almond Topped Chocolate Loaf Cake with PKK By Diksha Standee — custom gifting creation by Pittara Khushiyan Ka"
         }
       ]
     },
@@ -1097,32 +1185,6 @@
       ]
     },
     {
-      "id": "pkk155",
-      "name": "Pink Sprinkled White Heart Piñata Cake Box with Mallet & Pink Bow",
-      "category": "Personalised & Occasion Gifts",
-      "instagramUrl": "",
-      "images": [
-        {
-          "src": "assets/products/pkk155.webp",
-          "thumb": "assets/products/pkk155-400w.webp",
-          "width": 1080,
-          "height": 1080,
-          "thumbWidth": 400,
-          "thumbHeight": 400,
-          "alt": "Pink Sprinkled White Heart Piñata Cake Box with Mallet & Pink Bow (gift box) — custom gifting creation by Pittara Khushiyan Ka"
-        },
-        {
-          "src": "assets/products/pkk155-2.webp",
-          "thumb": "assets/products/pkk155-2-400w.webp",
-          "width": 1080,
-          "height": 1080,
-          "thumbWidth": 400,
-          "thumbHeight": 400,
-          "alt": "Pink Sprinkled White Heart Piñata Cake Box with Mallet & Pink Bow (open box) — custom gifting creation by Pittara Khushiyan Ka"
-        }
-      ]
-    },
-    {
       "id": "pkk93",
       "name": "Red & Bandhani Bridal Suit Trousseau Tray with Pearl String & Net Fan",
       "category": "Wedding & Trousseau",
@@ -1304,7 +1366,7 @@
     {
       "id": "pkk145",
       "name": "“DM to Smash It” Pink Heart Piñata Cake with Mallet & Blue Rose",
-      "category": "Personalised & Occasion Gifts",
+      "category": "Cakes & Piñata Cakes",
       "instagramUrl": "",
       "images": [
         {
@@ -1372,7 +1434,7 @@
     {
       "id": "pkk156",
       "name": "Gold-Dusted Black & Gold Heart Piñata Cake with Mallet, Red Ribbon & Roses",
-      "category": "Personalised & Occasion Gifts",
+      "category": "Cakes & Piñata Cakes",
       "instagramUrl": "",
       "images": [
         {
@@ -1787,41 +1849,6 @@
       ]
     },
     {
-      "id": "pkk149",
-      "name": "Signature Round Dry Fruit & Tutti-Frutti Cake in Floral Handle Window Box",
-      "category": "Festive & Snack Hampers",
-      "instagramUrl": "",
-      "images": [
-        {
-          "src": "assets/products/pkk149.webp",
-          "thumb": "assets/products/pkk149-400w.webp",
-          "width": 1080,
-          "height": 1080,
-          "thumbWidth": 400,
-          "thumbHeight": 400,
-          "alt": "Signature Round Dry Fruit & Tutti-Frutti Cake in Floral Handle Window Box (top view) — custom gifting creation by Pittara Khushiyan Ka"
-        },
-        {
-          "src": "assets/products/pkk149-2.webp",
-          "thumb": "assets/products/pkk149-2-400w.webp",
-          "width": 1080,
-          "height": 1080,
-          "thumbWidth": 400,
-          "thumbHeight": 400,
-          "alt": "Signature Round Dry Fruit & Tutti-Frutti Cake in Floral Handle Window Box (unboxed view) — custom gifting creation by Pittara Khushiyan Ka"
-        },
-        {
-          "src": "assets/products/pkk149-3.webp",
-          "thumb": "assets/products/pkk149-3-400w.webp",
-          "width": 1080,
-          "height": 1080,
-          "thumbWidth": 400,
-          "thumbHeight": 400,
-          "alt": "Signature Round Dry Fruit & Tutti-Frutti Cake in Floral Handle Window Box (packaged box) — custom gifting creation by Pittara Khushiyan Ka"
-        }
-      ]
-    },
-    {
       "id": "pkk100",
       "name": "Peacock Feather, Rose & Gold Tassel Sky Blue Net Potli",
       "category": "Shagun & Money Gifts",
@@ -1926,7 +1953,7 @@
     {
       "id": "pkk157",
       "name": "Rainbow Star-Sprinkled Dark Chocolate Heart Piñata Cake with Pink Bow Mallet",
-      "category": "Personalised & Occasion Gifts",
+      "category": "Cakes & Piñata Cakes",
       "instagramUrl": "",
       "images": [
         {
@@ -2740,32 +2767,6 @@
       ]
     },
     {
-      "id": "pkk162",
-      "name": "Chocolate, Pistachio, Almond & Choco-Chip Dry Fruit Loaf Cake",
-      "category": "Festive & Snack Hampers",
-      "instagramUrl": "",
-      "images": [
-        {
-          "src": "assets/products/pkk162.webp",
-          "thumb": "assets/products/pkk162-400w.webp",
-          "width": 1080,
-          "height": 1080,
-          "thumbWidth": 400,
-          "thumbHeight": 400,
-          "alt": "Chocolate, Pistachio, Almond & Choco-Chip Dry Fruit Loaf Cake (whole loaf) — custom gifting creation by Pittara Khushiyan Ka"
-        },
-        {
-          "src": "assets/products/pkk162-2.webp",
-          "thumb": "assets/products/pkk162-2-400w.webp",
-          "width": 1080,
-          "height": 1080,
-          "thumbWidth": 400,
-          "thumbHeight": 400,
-          "alt": "Chocolate, Pistachio, Almond & Choco-Chip Dry Fruit Loaf Cake (sliced view) — custom gifting creation by Pittara Khushiyan Ka"
-        }
-      ]
-    },
-    {
       "id": "pkk59",
       "name": "Wooden Rolled Currency Carry Basket with Baby’s Breath & Rose Bow",
       "category": "Shagun & Money Gifts",
@@ -2785,7 +2786,7 @@
     {
       "id": "pkk158",
       "name": "Red Drizzle & Silver Pearl Decorated White Heart Piñata Cake with Mallet",
-      "category": "Personalised & Occasion Gifts",
+      "category": "Cakes & Piñata Cakes",
       "instagramUrl": "",
       "images": [
         {
@@ -2836,7 +2837,7 @@
     {
       "id": "pkk160",
       "name": "Walnut & Date Topped Round Plum Cake on Wooden Slice",
-      "category": "Festive & Snack Hampers",
+      "category": "Cakes & Piñata Cakes",
       "instagramUrl": "",
       "images": [
         {
@@ -3057,7 +3058,7 @@
     {
       "id": "pkk163",
       "name": "Choco-Chip & Tutti-Frutti Topped Golden Cake on Black Plate",
-      "category": "Festive & Snack Hampers",
+      "category": "Cakes & Piñata Cakes",
       "instagramUrl": "",
       "images": [
         {
