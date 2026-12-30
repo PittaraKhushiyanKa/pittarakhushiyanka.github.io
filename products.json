@@ -3711,7 +3711,18 @@
       "stars": 5,
       "text": "Very good quality products nice collection",
       "screenshot": "assets/products/review-rev25.webp",
-      "consentConfirmed": true
+      "consentConfirmed": true,
+      "referenceUrl": "https://share.google/nhgVkN1dhkvWqRvWD"
+    },
+    {
+      "id": "rev26",
+      "who": "Pluto Kaur",
+      "source": "Google",
+      "stars": 5,
+      "text": "Very tasty cakes",
+      "screenshot": "assets/products/review-rev26.webp",
+      "consentConfirmed": true,
+      "referenceUrl": "https://share.google/5Lq57A7irW5lteZcS"
     }
   ]
 }
