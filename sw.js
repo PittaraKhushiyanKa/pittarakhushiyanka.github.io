@@ -1,12 +1,12 @@
-/* Pittara Khushiyan Ka — Resilient Offline Service Worker (v3)
+/* Pittara Khushiyan Ka — Resilient Offline Service Worker (v4)
  * Features: Cache-Stampede Protection (Request Coalescing), Network Timeout Deadlines,
  *           Bounded Image Cache Eviction, and Health Ping Support.
  */
 "use strict";
 
-var SW_VERSION = "3.0";
-var SHELL_CACHE = "pkk-shell-v3";
-var IMAGE_CACHE = "pkk-images-v3";
+var SW_VERSION = "4.0";
+var SHELL_CACHE = "pkk-shell-v4";
+var IMAGE_CACHE = "pkk-images-v4";
 var MAX_CACHED_IMAGES = 160;
 var SHELL_TIMEOUT_MS = 4500;
 var ASSET_TIMEOUT_MS = 6500;

@@ -9,7 +9,7 @@
   <meta name="author" content="Pittara Khushiyan Ka">
   <meta name="geo.region" content="IN-PB">
   <meta name="geo.placename" content="Bathinda, Punjab">
-  <meta name="theme-color" content="#10192b">
+  <meta name="theme-color" content="#132238">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
   <!-- Google Search Console Verification: paste your GSC meta tag below when claiming your property -->
   <!-- <meta name="google-site-verification" content="PASTE_YOUR_GSC_VERIFICATION_CODE_HERE"> -->
@@ -1728,73 +1728,97 @@
 
   <style>
     :root {
-      --bg: #fffafb;
-      --bg-soft: #fdf4f6;
-      --card: #ffffff;
-      --ink: #14213d;
-      --ink-soft: #2e3b55;
-      --mut: #525d73;
-      --gold: #c9a24b;
-      --gold-ink: #825f16;
-      --gold-soft: rgba(201, 162, 75, 0.14);
-      --pink: #fde4ea;
-      --pink-deep: #f8cfd9;
-      --line: #f0d9df;
-      --navy-top: #10192b;
-      --navy-bot: #050b1a;
-      --wa: #167940;
+      /* === DESIGN SYSTEM LOCK: Derived 4-Color Palette (#132238 Main) === */
+      --ds-main: #132238;          /* Midpoint midnight navy (215.7°, 49.3%, 14.7%) */
+      --ds-dark: #070D15;          /* Outer vignette dark navy (5.6% lightness) */
+      --ds-light: #CBD7E8;         /* Soft ice-blue tint (215.7°, 38%, 85.3%) */
+      --ds-accent: #88AB3A;        /* Lifted olive-chartreuse (78.9°, 49.3%, 45%) — 6.04:1 on Main, 7.36:1 on Dark */
+      --ds-accent-deep: #2C3813;   /* Base olive-chartreuse (14.7% lightness) — 12.48:1 AAA on White, 8.58:1 AAA on Light */
+
+      /* === 60-30-10 COLOR RULE (Light Mode) === */
+      --bg: #F4F7FB;               /* 60% Dominant surface (pale tint of #CBD7E8) */
+      --bg-soft: #E9EFF7;          /* 30% Secondary recessed surface */
+      --card: #FFFFFF;             /* 30% Supporting card surface */
+      --ink: #132238;              /* Primary ink (15.99:1 AAA on white, 14.88:1 AAA on bg) */
+      --ink-soft: #263852;         /* Secondary body ink */
+      --mut: #4B5D78;              /* Muted supporting copy */
+      --gold: #88AB3A;             /* 10% Accent fill / active indicator (paired with #070D15 ink = 7.36:1 AAA) */
+      --gold-ink: #2C3813;         /* 10% Accent text on light surfaces (12.48:1 AAA) */
+      --gold-soft: rgba(136, 171, 58, 0.14);
+      --pink: #E3EBF5;             /* Ice-blue secondary interactive fill (replaces stray pink) */
+      --pink-deep: #CBD7E8;        /* Ice-blue hover fill */
+      --line: #CBD7E8;             /* Crisp hairline border from Light token */
+      --navy-top: #132238;         /* Hero & Topbar Main glow */
+      --navy-bot: #070D15;         /* Hero outer vignette Dark */
+      --wa: #167940;               /* Functional WhatsApp semantic green */
       --wa-hover: #116233;
-      --red: #c11f30;
-      --shadow-sm: 0 2px 10px rgba(20, 33, 61, 0.05);
-      --shadow-md: 0 10px 28px rgba(20, 33, 61, 0.09);
-      --shadow-lg: 0 20px 50px rgba(5, 11, 26, 0.24);
-      --radius-sm: 10px;
-      --radius-md: 16px;
-      --radius-lg: 22px;
+      --red: #c11f30;              /* Functional destructive / heart red */
+
+      /* === 1 STRICT 8-POINT SPACING SCALE === */
+      --sp-1: 8px;
+      --sp-2: 16px;
+      --sp-3: 24px;
+      --sp-4: 32px;
+      --sp-6: 48px;
+
+      /* === 2 LOCKED FONTS & 3-TIER RESPONSIVE TYPE SCALE === */
       --serif: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
       --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --type-display: clamp(1.75rem, 4.4vw, 2.75rem);
+      --type-display-sub: clamp(1.375rem, 3vw, 1.875rem);
+      --type-body: clamp(0.9375rem, 1.1vw, 1.0625rem);
+      --type-label: clamp(0.75rem, 0.85vw, 0.8125rem);
+
+      /* Elevation & 8px-Aligned Radii */
+      --shadow-sm: 0 2px 8px rgba(7, 13, 21, 0.06);
+      --shadow-md: 0 8px 24px rgba(7, 13, 21, 0.11);
+      --shadow-lg: 0 16px 48px rgba(7, 13, 21, 0.28);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
     }
 
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        --bg: #0f1524;
-        --bg-soft: #151c30;
-        --card: #1a2238;
-        --ink: #f5efe6;
-        --ink-soft: #dfe5f2;
-        --mut: #b0bad0;
-        --gold: #e8c779;
-        --gold-ink: #f0d592;
-        --gold-soft: rgba(232, 199, 121, 0.16);
-        --pink: #2a2440;
-        --pink-deep: #372f54;
-        --line: #2d3654;
+        /* 60-30-10 Dark Mode: 60% #070D15, 30% #132238, 10% #88AB3A */
+        --bg: #070D15;
+        --bg-soft: #0C1626;
+        --card: #132238;
+        --ink: #CBD7E8;
+        --ink-soft: #E4ECF7;
+        --mut: #9AB0CC;
+        --gold: #88AB3A;
+        --gold-ink: #A3C754;
+        --gold-soft: rgba(136, 171, 58, 0.18);
+        --pink: #1A2D4A;
+        --pink-deep: #243C60;
+        --line: rgba(203, 215, 232, 0.2);
         --wa: #1f9d55;
         --wa-hover: #25b864;
         --red: #ff6b78;
-        --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.28);
-        --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.38);
+        --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.34);
+        --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.44);
       }
     }
 
     :root[data-theme="dark"] {
-      --bg: #0f1524;
-      --bg-soft: #151c30;
-      --card: #1a2238;
-      --ink: #f5efe6;
-      --ink-soft: #dfe5f2;
-      --mut: #b0bad0;
-      --gold: #e8c779;
-      --gold-ink: #f0d592;
-      --gold-soft: rgba(232, 199, 121, 0.16);
-      --pink: #2a2440;
-      --pink-deep: #372f54;
-      --line: #2d3654;
+      --bg: #070D15;
+      --bg-soft: #0C1626;
+      --card: #132238;
+      --ink: #CBD7E8;
+      --ink-soft: #E4ECF7;
+      --mut: #9AB0CC;
+      --gold: #88AB3A;
+      --gold-ink: #A3C754;
+      --gold-soft: rgba(136, 171, 58, 0.18);
+      --pink: #1A2D4A;
+      --pink-deep: #243C60;
+      --line: rgba(203, 215, 232, 0.2);
       --wa: #1f9d55;
       --wa-hover: #25b864;
       --red: #ff6b78;
-      --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.28);
-      --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.38);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.34);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.44);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -5140,6 +5164,376 @@
       word-break: break-word;
     }
 
+
+    /* === BATCH 9: DESIGN SYSTEM LOCK, 8-PT GRID, 3-TIER TYPE, 60-30-10 PALETTE, HERO 3D & SCROLL STORYTELLING === */
+
+    /* Scroll Storytelling Progress Bar (10% Accent) */
+    .scroll-progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      z-index: 195;
+      background: linear-gradient(90deg, var(--ds-accent), #A3C754);
+      transform-origin: left center;
+      transform: scaleX(0);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+    body.has-scroll-story .scroll-progress-bar {
+      opacity: 1;
+    }
+
+    /* 3-Tier Type Scale Lock (Display / Body / Labels) */
+    body {
+      font-family: var(--sans);
+      font-size: var(--type-body);
+      line-height: 1.55;
+    }
+    .hero-title {
+      font-family: var(--serif);
+      font-size: var(--type-display);
+      font-weight: 700;
+      line-height: 1.15;
+      color: #FFFFFF;
+      letter-spacing: 0.02em;
+      margin: var(--sp-1) 0;
+    }
+    .sec-title {
+      font-family: var(--serif);
+      font-size: var(--type-display-sub);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+    .sec-sub, .hero-tagline {
+      font-family: var(--sans);
+      font-size: var(--type-body);
+      line-height: 1.55;
+    }
+    .sec-eyebrow,
+    .brand-mini-sub,
+    .p-cat,
+    .p-price-tag,
+    .tour-step-pill,
+    .cmd-group-label {
+      font-family: var(--sans);
+      font-size: var(--type-label);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .p-title {
+      font-family: var(--sans);
+      font-size: var(--type-body);
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    /* 60-30-10 Palette Lock on Chrome, Hero, Buttons, Modals & Shortlist */
+    .topbar {
+      background: rgba(7, 13, 21, 0.94);
+      border-bottom: 1px solid rgba(203, 215, 232, 0.16);
+      color: #CBD7E8;
+    }
+    .brand-mini { color: #FFFFFF; }
+    .brand-mini img { border-color: rgba(136, 171, 58, 0.55); }
+    .brand-mini-sub { color: var(--ds-accent); }
+    .desk-nav button { color: #CBD7E8; padding: var(--sp-1) var(--sp-2); }
+    .desk-nav button[aria-current="page"],
+    .desk-nav.has-glide button[aria-current="page"] { color: #FFFFFF; }
+    .nav-glide-pill {
+      background: rgba(136, 171, 58, 0.2);
+      border-color: rgba(136, 171, 58, 0.72);
+      box-shadow: 0 2px 10px rgba(136, 171, 58, 0.18);
+    }
+    .icon-btn,
+    .topbar-search-wrap {
+      border-color: rgba(203, 215, 232, 0.28);
+      background: rgba(19, 34, 56, 0.65);
+      color: #CBD7E8;
+    }
+    .icon-btn:hover,
+    .topbar-search-wrap:hover {
+      background: rgba(136, 171, 58, 0.18);
+      border-color: var(--ds-accent);
+      color: #FFFFFF;
+    }
+    .topbar-search-wrap.is-expanded {
+      background: var(--ds-dark);
+      border-color: var(--ds-accent);
+      box-shadow: 0 0 0 3px rgba(136, 171, 58, 0.22);
+    }
+    .theme-track {
+      border-color: rgba(203, 215, 232, 0.4);
+      background: rgba(203, 215, 232, 0.12);
+    }
+    .theme-toggle-btn.is-dark .theme-track {
+      background: rgba(136, 171, 58, 0.32);
+      border-color: var(--ds-accent);
+    }
+    .theme-knob {
+      background: var(--ds-accent);
+      color: var(--ds-dark);
+    }
+    .theme-toggle-btn.is-dark .theme-knob {
+      background: var(--ds-light);
+      color: var(--ds-dark);
+    }
+
+    /* Hero Midnight Glow (#132238 -> #070D15) + Scroll-Driven Mood Lighting */
+    .hero {
+      --hero-scroll: 0;
+      background:
+        radial-gradient(circle at 50% calc(28% - var(--hero-scroll) * 14%), rgba(136, 171, 58, calc(0.14 - var(--hero-scroll) * 0.08)) 0%, rgba(19, 34, 56, 0) 50%),
+        radial-gradient(circle at 50% 34%, #132238 0%, #0B1524 52%, #070D15 100%);
+      color: #CBD7E8;
+      border-bottom: 2px solid rgba(136, 171, 58, 0.42);
+      padding: var(--sp-4) var(--sp-2) var(--sp-4);
+      overflow: hidden;
+    }
+    @media (min-width: 768px) {
+      .hero { padding: var(--sp-6) var(--sp-3) var(--sp-6); }
+    }
+    .hero-inner {
+      transform: translate3d(0, calc(var(--hero-scroll) * -18px), 0);
+      opacity: calc(1 - var(--hero-scroll) * 0.25);
+      will-change: transform, opacity;
+    }
+    .hero-tagline {
+      color: #CBD7E8;
+      margin: 0 auto var(--sp-3);
+    }
+    .gold-rule {
+      width: 64px;
+      height: 2px;
+      margin: var(--sp-2) auto;
+      background: linear-gradient(90deg, transparent, var(--ds-accent), transparent);
+    }
+    .trust-strip {
+      gap: var(--sp-1) var(--sp-3);
+      padding-top: var(--sp-2);
+      border-top-color: rgba(203, 215, 232, 0.18);
+      color: #CBD7E8;
+    }
+    .trust-dot { color: var(--ds-accent); }
+    .trust-item-btn {
+      background: rgba(136, 171, 58, 0.16);
+      border-color: rgba(136, 171, 58, 0.55);
+      color: #CBD7E8;
+    }
+    .trust-item-btn:hover {
+      background: rgba(136, 171, 58, 0.28);
+      border-color: var(--ds-accent);
+      color: #FFFFFF;
+    }
+
+    /* Lightweight 3D Glass Hero Centerpiece */
+    .hero-3d-stage {
+      display: inline-block;
+      perspective: 900px;
+      margin-bottom: var(--sp-2);
+    }
+    .hero-glass-card {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--sp-2);
+      border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, rgba(19, 34, 56, 0.85), rgba(7, 13, 21, 0.78));
+      border: 1px solid rgba(203, 215, 232, 0.24);
+      box-shadow:
+        0 16px 40px rgba(7, 13, 21, 0.55),
+        inset 0 1px 0 rgba(203, 215, 232, 0.22),
+        0 0 0 1px rgba(136, 171, 58, 0.18);
+      transform-style: preserve-3d;
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease, border-color 0.24s ease;
+      overflow: hidden;
+    }
+    .hero-glass-card.is-tilting {
+      transition: transform 0.08s linear;
+      border-color: rgba(136, 171, 58, 0.6);
+      box-shadow:
+        0 24px 56px rgba(7, 13, 21, 0.68),
+        inset 0 1px 0 rgba(203, 215, 232, 0.32),
+        0 0 24px rgba(136, 171, 58, 0.18);
+    }
+    .hero-glass-card .hero-logo {
+      transform: translateZ(20px);
+      display: block;
+    }
+    .hero-glass-glare {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at var(--gx, 50%) var(--gy, 25%), rgba(203, 215, 232, 0.2), transparent 58%);
+      opacity: 0.55;
+      transition: opacity 0.25s ease;
+    }
+    .hero-glass-card.is-tilting .hero-glass-glare {
+      opacity: 0.9;
+    }
+    body.no-hero-3d .hero-glass-card {
+      transform: none !important;
+      box-shadow: var(--shadow-md);
+    }
+    body.no-hero-3d .hero-glass-glare { display: none; }
+
+    /* Accent CTAs & High-Contrast WCAG AAA Pairing (#070D15 on #88AB3A = 7.36:1) */
+    .btn {
+      padding: var(--sp-1) var(--sp-3);
+      min-height: 44px;
+      border-radius: var(--radius-sm);
+    }
+    .btn-sm {
+      padding: var(--sp-1) var(--sp-2);
+      min-height: 36px;
+    }
+    .btn-gold {
+      background: var(--ds-accent);
+      color: var(--ds-dark);
+      box-shadow: 0 6px 18px rgba(136, 171, 58, 0.28);
+    }
+    .btn-gold:hover {
+      background: #98BC48;
+      color: var(--ds-dark);
+    }
+    .btn-outline-light {
+      background: rgba(203, 215, 232, 0.08);
+      color: #FFFFFF;
+      border: 1px solid rgba(203, 215, 232, 0.42);
+    }
+    .btn-outline-light:hover {
+      background: rgba(136, 171, 58, 0.2);
+      border-color: var(--ds-accent);
+    }
+    .skip-link {
+      background: var(--ds-accent);
+      color: var(--ds-dark);
+    }
+    .topic-pill[aria-pressed="true"] {
+      background: var(--ds-accent);
+      color: var(--ds-dark);
+      border-color: var(--ds-accent);
+    }
+    .toast {
+      background: var(--ds-main);
+      color: #FFFFFF;
+      border-color: var(--ds-accent);
+    }
+    .toast-undo-btn {
+      background: var(--ds-accent);
+      color: var(--ds-dark);
+    }
+    .shortlist-bar {
+      background: rgba(19, 34, 56, 0.96);
+      color: #CBD7E8;
+      border-color: rgba(136, 171, 58, 0.72);
+    }
+    .sl-thumbs img { border-color: var(--ds-accent); background: var(--ds-dark); }
+    .sl-bar-text small { color: var(--ds-accent); }
+    .lb-dialog {
+      background: var(--ds-main);
+      color: #CBD7E8;
+      border-color: rgba(136, 171, 58, 0.55);
+    }
+    .lb-stage { background: var(--ds-dark); }
+    .lb-meta h2 { color: #FFFFFF; }
+    .lb-meta small,
+    .lb-price-tag,
+    .lb-swipe-hint,
+    .p-multi-pill {
+      color: #CBD7E8;
+      border-color: rgba(136, 171, 58, 0.55);
+    }
+    .lb-thumb.active { border-color: var(--ds-accent); }
+    .rev-bar-fill {
+      background: linear-gradient(90deg, var(--ds-accent), #A3C754);
+    }
+    .rev-stars, .rev-stars-sm { color: var(--ds-accent); }
+    :root:not([data-theme="dark"]) .rev-stars,
+    :root:not([data-theme="dark"]) .rev-stars-sm {
+      color: var(--ds-accent-deep);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .rev-stars,
+      :root:not([data-theme="light"]) .rev-stars-sm {
+        color: var(--ds-accent);
+      }
+    }
+    .p-media-placeholder {
+      background: linear-gradient(135deg, var(--ds-main), var(--ds-dark));
+      color: var(--ds-light);
+    }
+    body.has-modal-open { background: var(--ds-dark); }
+
+    /* Strict 8-Point Grid Alignment Across Layout Rhythm */
+    .topbar-inner { padding: var(--sp-1) var(--sp-2); gap: var(--sp-2); }
+    .hero-ctas { gap: var(--sp-2); margin-bottom: var(--sp-3); }
+    .container { padding: var(--sp-3) var(--sp-2) var(--sp-4); }
+    @media (min-width: 768px) {
+      .container { padding: var(--sp-4) var(--sp-3) var(--sp-6); }
+    }
+    .draft-banner, .offline-banner { margin-top: var(--sp-2); padding: 0 var(--sp-2); }
+    @media (min-width: 768px) {
+      .draft-banner, .offline-banner { padding: 0 var(--sp-3); }
+    }
+    .sec-head { gap: var(--sp-2); margin-bottom: var(--sp-3); }
+    .controls-card { padding: var(--sp-2); margin-bottom: var(--sp-3); }
+    .search-row { gap: var(--sp-1); margin-bottom: var(--sp-2); }
+    .chips { gap: var(--sp-1); }
+    .chip { padding: var(--sp-1) var(--sp-2); font-size: var(--type-label); }
+    .product-grid { gap: var(--sp-2); }
+    @media (min-width: 980px) {
+      .product-grid { gap: var(--sp-3); }
+    }
+    .p-body { padding: var(--sp-2); gap: var(--sp-1); }
+    .p-actions { padding-top: var(--sp-1); gap: var(--sp-1); }
+    .p-actions .btn { padding: var(--sp-1) var(--sp-2); min-height: 40px; }
+    .home-rev-section { margin-top: var(--sp-6); padding-top: var(--sp-4); }
+    .home-rev-head { gap: var(--sp-2); margin-bottom: var(--sp-2); }
+    .home-rev-track { gap: var(--sp-2); }
+    .home-rev-card { padding: var(--sp-2); gap: var(--sp-1); }
+    .rev-hero-card { padding: var(--sp-3); gap: var(--sp-3); margin-bottom: var(--sp-3); }
+    .rev-cta-grid { gap: var(--sp-2); margin-bottom: var(--sp-3); }
+    .rev-grid { gap: var(--sp-2); margin-top: var(--sp-3); }
+    .rev-card { padding: var(--sp-2); gap: var(--sp-2); }
+    .links-grid { gap: var(--sp-2); }
+    a.link-card, button.link-card { padding: var(--sp-2); gap: var(--sp-2); }
+    .faq-section { padding: var(--sp-1) var(--sp-2) var(--sp-4); }
+    @media (min-width: 768px) {
+      .faq-section { padding: var(--sp-2) var(--sp-3) var(--sp-6); }
+    }
+    .faq-shell { padding: var(--sp-3); }
+    .faq-list { gap: var(--sp-2); margin-top: var(--sp-2); }
+    details.faq-item { padding: var(--sp-2); }
+    .site-footer { padding: var(--sp-4) var(--sp-2); }
+    .modal-card { padding: var(--sp-3); }
+    .mgr-panel { padding: var(--sp-3); margin-bottom: var(--sp-3); }
+    .mgr-grid { gap: var(--sp-2); }
+    .mgr-box { padding: var(--sp-2); }
+    .load-more-wrap { margin-top: var(--sp-3); }
+
+    /* Scroll Storytelling Section & Card Reveals (IntersectionObserver) */
+    .reveal-up {
+      opacity: 0;
+      transform: translate3d(0, 16px, 0);
+      transition: opacity 0.36s cubic-bezier(0.22, 1, 0.36, 1), transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+      transition-delay: var(--reveal-delay, 0ms);
+    }
+    .reveal-up.is-revealed {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+    body:not(.has-scroll-story) .reveal-up {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation-duration: 0.01ms !important;
@@ -5152,6 +5546,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="scroll-progress-bar" id="scroll-progress-bar" aria-hidden="true"></div>
 
   <div id="page-shell" class="page-shell">
   <header class="topbar">
@@ -5199,11 +5594,14 @@
   <div id="hero-slot">
     <section class="hero" aria-label="Brand introduction">
       <div class="hero-inner">
-        <div class="hero-logo-wrap">
-          <img class="hero-logo" src="assets/logo/pittara-logo.webp" alt="Pittara Khushiyan Ka logo" width="380" height="387" fetchpriority="high" decoding="async">
+        <div class="hero-3d-stage">
+          <div class="hero-glass-card">
+            <div class="hero-glass-glare" aria-hidden="true"></div>
+            <img class="hero-logo" src="assets/logo/pittara-logo.webp" alt="Pittara Khushiyan Ka logo" width="380" height="387" fetchpriority="high" decoding="async">
+          </div>
         </div>
         <h1 class="hero-title">Pittara Khushiyan Ka</h1>
-        <p style="margin:0 0 4px;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#e8c779;font-weight:600">PKK Luxury Gifting Studio • Bathinda, Punjab</p>
+        <p style="margin:0 0 4px;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#88AB3A;font-weight:700">PKK Luxury Gifting Studio • Bathinda, Punjab</p>
         <div class="gold-rule" aria-hidden="true"></div>
         <p class="hero-tagline">All our products are highly customisable and built with love and customers’ preferences 💖</p>
         <div class="hero-ctas">
@@ -5489,7 +5887,9 @@
       magneticButtons: true,
       stackRecede: true,
       homeReviewsStrip: true,
-      onboardingTour: true
+      onboardingTour: true,
+      scrollStorytelling: true,
+      heroDepth3d: true
     };
     var I18N = {
       en: {
@@ -6431,6 +6831,120 @@
       }
       state.tourStep = 0;
       renderOnboardingTour();
+    }
+
+    /* Batch 9: Lightweight Hero 3D Glass Tilt & Scroll Storytelling (Feature-Flagged) */
+    var revealObserver = null;
+    var scrollStoryRaf = 0;
+
+    function bindHero3dTilt(scopeEl) {
+      var card = $("hero-glass-card");
+      var hero = scopeEl ? scopeEl.querySelector(".hero") : document.querySelector(".hero");
+      if (!card || !hero) return;
+      if (!isFlagOn("heroDepth3d") || prefersReducedMotion()) {
+        card.style.transform = "";
+        return;
+      }
+      if (!window.matchMedia || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+      if (hero.dataset.tilt3dBound === "1") return;
+      hero.dataset.tilt3dBound = "1";
+
+      hero.addEventListener("mousemove", function (ev) {
+        if (!isFlagOn("heroDepth3d") || prefersReducedMotion()) return;
+        var rect = card.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        var nx = Math.max(-1.4, Math.min(1.4, (ev.clientX - (rect.left + rect.width / 2)) / (rect.width * 0.9)));
+        var ny = Math.max(-1.4, Math.min(1.4, (ev.clientY - (rect.top + rect.height / 2)) / (rect.height * 0.9)));
+        var ry = (nx * 6.5).toFixed(2);
+        var rx = (-ny * 6.5).toFixed(2);
+        card.classList.add("is-tilting");
+        card.style.transform = "rotateX(" + rx + "deg) rotateY(" + ry + "deg)";
+        card.style.setProperty("--gx", Math.round(50 + nx * 32) + "%");
+        card.style.setProperty("--gy", Math.round(35 + ny * 32) + "%");
+      });
+
+      hero.addEventListener("mouseleave", function () {
+        card.classList.remove("is-tilting");
+        card.style.transform = "";
+        card.style.setProperty("--gx", "50%");
+        card.style.setProperty("--gy", "25%");
+      });
+    }
+
+    function updateScrollStorytelling() {
+      var bar = $("scroll-progress-bar");
+      var enabled = isFlagOn("scrollStorytelling") && !prefersReducedMotion();
+      document.body.classList.toggle("has-scroll-story", enabled);
+      if (!enabled) {
+        if (bar) bar.style.transform = "scaleX(0)";
+        var hOff = document.querySelector(".hero");
+        if (hOff) hOff.style.setProperty("--hero-scroll", "0");
+        return;
+      }
+      var doc = document.documentElement;
+      var maxScroll = Math.max(1, (doc.scrollHeight || 1) - (window.innerHeight || 1));
+      var pct = Math.max(0, Math.min(1, (window.scrollY || 0) / maxScroll));
+      if (bar) bar.style.transform = "scaleX(" + pct.toFixed(4) + ")";
+
+      var hero = document.querySelector(".hero");
+      if (hero) {
+        var hHeight = Math.max(240, hero.offsetHeight || 360);
+        var heroPct = Math.max(0, Math.min(1, (window.scrollY || 0) / hHeight));
+        hero.style.setProperty("--hero-scroll", heroPct.toFixed(3));
+      }
+    }
+
+    function observeScrollReveals(rootEl) {
+      var scope = rootEl || document;
+      var nodes = scope.querySelectorAll(".p-card, .rev-card, .home-rev-section, .faq-shell, .link-card");
+      if (!nodes.length) return;
+      var enabled = isFlagOn("scrollStorytelling") && !prefersReducedMotion() && typeof IntersectionObserver !== "undefined";
+      if (!enabled) {
+        nodes.forEach(function (el) {
+          el.classList.remove("reveal-up");
+          el.classList.add("is-revealed");
+        });
+        return;
+      }
+      if (!revealObserver) {
+        revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-revealed");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { rootMargin: "0px 0px -32px 0px", threshold: 0.04 });
+      }
+      var vh = window.innerHeight || 800;
+      nodes.forEach(function (el, idx) {
+        if (el.classList.contains("is-revealed")) return;
+        var rect = el.getBoundingClientRect();
+        if (rect.top < vh * 0.96) {
+          el.classList.add("is-revealed");
+          return;
+        }
+        el.style.setProperty("--reveal-delay", ((idx % 4) * 45) + "ms");
+        el.classList.add("reveal-up");
+        revealObserver.observe(el);
+      });
+    }
+
+    function applyVisualMotionFlags() {
+      document.body.classList.toggle("no-hero-3d", !isFlagOn("heroDepth3d"));
+      updateScrollStorytelling();
+      observeScrollReveals(document);
+    }
+
+    function initScrollStorytelling() {
+      applyVisualMotionFlags();
+      window.addEventListener("scroll", function () {
+        if (scrollStoryRaf) return;
+        scrollStoryRaf = requestAnimationFrame(function () {
+          scrollStoryRaf = 0;
+          updateScrollStorytelling();
+        });
+      }, { passive: true });
     }
 
     /* Batch 7: Feature Flags, Telemetry, Offline Banner, Request Coalescing & Health Check */
@@ -7598,9 +8112,14 @@
       slot.innerHTML =
         '<section class="hero" aria-label="Brand introduction">' +
           '<div class="hero-inner">' +
-            '<div class="hero-logo-wrap" id="hero-logo-slot"></div>' +
+            '<div class="hero-3d-stage">' +
+              '<div class="hero-glass-card" id="hero-glass-card">' +
+                '<div class="hero-glass-glare" aria-hidden="true"></div>' +
+                '<div class="hero-logo-wrap" id="hero-logo-slot" style="margin-bottom:0"></div>' +
+              '</div>' +
+            '</div>' +
             '<h1 class="hero-title">' + esc(biz.name) + '</h1>' +
-            '<p style="margin:0 0 4px;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#e8c779;font-weight:600">PKK Luxury Gifting Studio • Bathinda, Punjab</p>' +
+            '<p style="margin:0 0 4px;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#88AB3A;font-weight:700">PKK Luxury Gifting Studio • Bathinda, Punjab</p>' +
             '<div class="gold-rule" aria-hidden="true"></div>' +
             '<p class="hero-tagline">' + esc(biz.tagline) + '</p>' +
             '<div class="hero-ctas">' +
@@ -7645,6 +8164,8 @@
         });
       }
       bindMagneticButtons(slot);
+      bindHero3dTilt(slot);
+      updateScrollStorytelling();
     }
 
     /* Render Draft Banner */
@@ -7866,7 +8387,9 @@
                 ["stackRecede", "Stack Recede Modals"],
                 ["magneticButtons", "Magnetic Hero Buttons"],
                 ["homeReviewsStrip", "Homepage Reviews Strip"],
-                ["onboardingTour", "First-Visit Quick Tour"]
+                ["onboardingTour", "First-Visit Quick Tour"],
+                ["scrollStorytelling", "Scroll Storytelling Reveals"],
+                ["heroDepth3d", "Hero 3D Glass Tilt"]
               ].map(function (pair) {
                 return '<label class="flag-item"><input type="checkbox" data-flag-toggle="' + pair[0] + '"' + (isFlagOn(pair[0]) ? ' checked' : '') + '><span>' + pair[1] + '</span></label>';
               }).join("") +
@@ -8104,6 +8627,7 @@
       var mount = $("gallery-grid-mount");
       if (!mount) return;
       hydrateWorkImages();
+      observeScrollReveals(mount);
 
       var resetBtn = $("reset-filters-btn");
       if (resetBtn) {
@@ -9663,6 +10187,9 @@
             hapticTick(8);
             setFeatureFlag(cb.dataset.flagToggle, cb.checked);
             if (cb.dataset.flagToggle === "homeReviewsStrip") renderMainOnly();
+            if (cb.dataset.flagToggle === "scrollStorytelling" || cb.dataset.flagToggle === "heroDepth3d") {
+              applyVisualMotionFlags();
+            }
             toast("Feature flag updated");
           };
         });
@@ -9712,6 +10239,7 @@
         state.tab === "reviews" ? renderReviewsView() :
         renderLinksView();
       bindMainEvents();
+      observeScrollReveals(document);
     }
 
     function renderAll() {
@@ -10066,6 +10594,7 @@
       initTheme();
       initLanguage();
       initNetworkStatusMonitor();
+      initScrollStorytelling();
       bindGlobalEvents();
 
       var fallbackEl = $("fallback-data");
@@ -10127,7 +10656,7 @@
       }
       window.addEventListener("load", function () {
         navigator.serviceWorker.register("./sw.js").then(function (reg) {
-          state.telemetry.swStatus = reg && reg.active ? "active (v3)" : "registered (v3)";
+          state.telemetry.swStatus = reg && reg.active ? "active (v4)" : "registered (v4)";
           logEvent("info", "sw.registered", state.telemetry.swStatus);
         }).catch(function (err) {
           state.telemetry.swStatus = "unavailable";
